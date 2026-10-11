@@ -4,12 +4,12 @@
 @import "shadcn/tailwind.css";
 
 @theme inline {
-    --font-sans: var(--font-space-mono), monospace;
-    --font-mono: var(--font-space-mono), monospace;
-    --font-heading: var(--font-space-mono), monospace;
-    --font-button: var(--font-space-mono), monospace;
-    --font-space-mono: var(--font-space-mono), monospace;
-    --font-smooch: var(--font-smooch), sans-serif;
+    --font-sans: var(--font-space-mono);
+    --font-mono: var(--font-smooch);
+    --font-heading: var(--font-space-mono);
+    --font-button: var(--font-space-mono);
+    --font-space-mono: var(--font-space-mono);
+    --font-smooch: var(--font-smooch);
     
     /* Citrus Lemon Theme Variables */
     --color-base-a: var(--base-a);
@@ -76,8 +76,8 @@
     --base-b: #1a1a1a;
     --base-c: #333333;
     --text-content: #eeeeee;
-    --primary-color: #14C38E; /* Emerald Jade */
-    --secondary-color: #15803d; /* Parrot dark green */
+    --primary-color: #ABF993; /* Emerald Jade */
+    --secondary-color: #ABF993; /* Parrot dark green */
     --special-text: #86efac; /* Light shade of green */
 
     /* Shadcn UI Workarounds - Map to Citrus Lemon */
@@ -136,7 +136,7 @@
     @apply border-border outline-ring/50;
     }
   body {
-    @apply bg-background text-foreground font-sans text-lg;
+    @apply bg-background text-foreground font-sans ;
     }
   html {
     @apply font-sans scroll-smooth;
@@ -144,7 +144,7 @@
     scroll-padding-top: 5.5rem;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-heading font-bold;
+    @apply font-heading font-bold ;
     }
   button, a, [role="button"], input[type="button"], input[type="submit"], input[type="reset"] {
     @apply font-button;
@@ -156,6 +156,10 @@
 ::view-transition-old(root), ::view-transition-new(root) {
     animation: none;
     mix-blend-mode: normal;
+}
+
+body, div, p{
+  @apply font-smooch
 }
 
 /* Custom Scrollbar */

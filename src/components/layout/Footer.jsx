@@ -87,11 +87,11 @@ export default function Footer() {
           <div className="lg:col-span-5 space-y-5 flex flex-col items-center lg:items-start">
             <Link href="/" className="cursor-target flex items-center gap-3.5 group w-fit">
               <Image
-                src="/logonobg.png"
+                src="/image.png"
                 alt="Araa Soft Logo"
                 width={48}
                 height={48}
-                className="w-11 h-11 invert object-contain group-hover:scale-105 transition-transform"
+                className="w-11 h-11 object-contain group-hover:scale-105 transition-transform"
               />
               <div className="flex flex-col">
                 <span className="font-heading text-2xl font-bold tracking-tight text-text-content">

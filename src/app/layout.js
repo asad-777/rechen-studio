@@ -9,12 +9,12 @@ import SchemaMarkup from "../components/seo/SchemaMarkup";
 const spaceMono = localFont({
   src: [
     {
-      path: "../fonts/SpaceMono-Regular.ttf",
+      path: "../fonts/SmoochSans-VariableFont_wght.ttf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../fonts/SpaceMono-Bold.ttf",
+      path: "../fonts/SmoochSans-VariableFont_wght.ttf",
       weight: "700",
       style: "normal",
     },
@@ -25,7 +25,7 @@ const spaceMono = localFont({
 
 
 const smoochSans = localFont({
-  src: "../fonts/SmoochSans-VariableFont_wght.ttf",
+  src: "../fonts/SpaceMono-Regular.ttf",
   variable: "--font-smooch",
   display: "swap",
 });
@@ -36,7 +36,7 @@ export const metadata = {
     default: "Araa Soft | Custom Web Development, Local SEO & AI Automation",
     template: "Araa Soft | Custom Web Development, Local SEO & AI Automation / %s",
   },
-  description: "At Araa Soft, we design and engineer custom high-speed websites, Google Local SEO Map Pack ranking systems, and automated lead capture engines for businesses and contractors.",
+  description: "At Araa Soft, we design and engineer custom high-speed websites, Google Local SEO ranking systems, and automated lead capture systems for businesses and private contractors.",
   keywords: [
     "custom web development",
     "local SEO agency",
@@ -59,9 +59,9 @@ export const metadata = {
     canonical: "/",
   },
   icons: {
-    icon: "/logobg.jpg",
-    shortcut: "/logobg.jpg",
-    apple: "/logobg.jpg",
+    icon: "/image.png",
+    shortcut: "/image.png",
+    apple: "/image.png",
   },
   verification: {
     google: "P2-zTB2CZK9jhHpma5PWMzgzXNuN5YSbdQ6cyfQB8MU",
@@ -78,7 +78,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "/logobg.jpg",
+        url: "/image.png",
         width: 1200,
         height: 630,
         alt: "Araa Soft - Custom Web Development & Local SEO",
@@ -89,7 +89,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Araa Soft | Custom Web Development, Local SEO & AI Automation",
     description: "High-performance custom web applications, Google Local SEO rankings, and automated lead generation systems.",
-    images: ["/logobg.jpg"],
+    images: ["/image.png"],
   },
   robots: {
     index: true,
@@ -134,7 +134,7 @@ export default function RootLayout({ children }) {
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
             "name": "Araa Soft",
-            "image": "https://araasoft.com/logobg.jpg",
+            "image": "https://araasoft.com/image.png",
             "url": "https://araasoft.com",
             "description": "At Araa Soft, we design and engineer custom high-speed websites, Google Local SEO Map Pack ranking systems, and automated lead capture engines for businesses and contractors."
           }}

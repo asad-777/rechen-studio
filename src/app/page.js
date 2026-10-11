@@ -22,11 +22,11 @@ export default function Home() {
 
   return (
     <HomeClientWrapper>
-      <TargetCursor 
+      <TargetCursor
         spinDuration={2}
         hideDefaultCursor={true}
         parallaxOn={true}
-        cursorColor="#14C38E" 
+        cursorColor="#14C38E"
       />
       <HomeInteractionTracker />
       {gaId && (
@@ -47,17 +47,15 @@ export default function Home() {
       )}
       <Hero />
 
-
       {/* <AffiliationCarousel /> */}
-      <ImpactStats />
+      <ServicesOverview />
       <ProblemStatement />
-      <BrandsMarquee />
-
 
       {/* <WhoWeHelp /> */}
-      <ServicesOverview />
 
       <ProcessSteps />
+      <ImpactStats />
+      <BrandsMarquee />
 
       {/* <FoundersSection /> */}
 
@@ -68,14 +66,14 @@ export default function Home() {
         schemaData={{
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          "mainEntity": faqsData.map(faq => ({
+          mainEntity: faqsData.map((faq) => ({
             "@type": "Question",
-            "name": faq.question,
-            "acceptedAnswer": {
+            name: faq.question,
+            acceptedAnswer: {
               "@type": "Answer",
-              "text": faq.answer
-            }
-          }))
+              text: faq.answer,
+            },
+          })),
         }}
       />
     </HomeClientWrapper>

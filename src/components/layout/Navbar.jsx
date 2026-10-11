@@ -36,8 +36,8 @@ export default function Navbar() {
     ...(pathname !== '/' ? [{ name: 'Home', href: '/' }] : []),
     { name: 'What We Do', href: '/services' },
     { name: 'Who We Help', href: '/#niches' },
-    { name: 'Get a Quote', href: '/contact-us' },
-    { name: 'About Us', href: '/about' },
+    { name: 'Success Stories', href: '/contact-us' },
+    { name: 'Careers', href: '/about' },
   ];
 
   const handleNavClick = (e, href) => {
@@ -95,35 +95,41 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" onClick={handleLogoClick} className="cursor-target flex items-center gap-3 shrink-0 group">
             <Image
-              src="/logonobg.png"
+              src="/image.png"
               alt="Araa Soft Logo"
               width={160}
               height={50}
-              className="w-auto h-13 md:h-15  object-contain  invert group-hover:opacity-90 transition-opacity"
+              className="w-auto h-11 md:h-13 object-contain group-hover:opacity-90 transition-opacity"
               priority
             />
-            <span className="font-heading text-xl sm:text-2xl font-bold tracking-tight text-text-content">
+            <span className="font-heading text-4xl sm:text-5xl font-bold tracking-tight text-text-content">
               Araa Soft
             </span>
           </Link>
 
           {/* Simple Desktop Nav Links (No dropdowns) */}
-          <nav className="hidden md:flex items-center gap-7 lg:gap-9">
-            {navLinks.map((link) => {
+          <nav className="hidden md:flex items-center gap-7 lg:gap-8  px-4 rounded-xl">
+            {navLinks.map((link, index) => {
               const isActive = pathname === link.href;
               return (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  onClick={(e) => handleNavClick(e, link.href)}
-                  className={`cursor-target font-mono text-sm font-semibold transition-colors duration-200 ${
-                    isActive
-                      ? 'text-primary-color'
-                      : 'text-text-content/80 hover:text-primary-color'
-                  }`}
-                >
-                  {link.name}
-                </Link>
+                <React.Fragment key={link.name}>
+                  <Link
+                    href={link.href}
+                    onClick={(e) => handleNavClick(e, link.href)}
+                    className={`cursor-target font-mono hover:scale-[1.2] hover:text-primary-a text-sm font-semibold duration-200 ${
+                      isActive
+                        ? 'text-primary-color'
+                        : 'text-text-content hover:text-primary-color'
+                    }`}
+                  >
+                    {link.name}
+                  </Link>
+                  {index < navLinks.length - 1 
+                  // && (
+                  //   <span className="text-white/60 text-2xl select-none" aria-hidden="true">•</span>
+                  // )
+                  }
+                </React.Fragment>
               );
             })}
           </nav>
@@ -149,10 +155,10 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
-              className="cursor-target p-2 rounded-xl bg-base-b border border-base-c text-text-content hover:text-primary-color hover:border-primary-color/50 transition-colors cursor-pointer"
+              className="cursor-target p-2 rounded-xl text-text-content cursor-pointer"
               aria-label="Open navigation menu"
             >
-              <List weight="bold" className="w-6 h-6" />
+              <List weight="bold" className="w-12 h-8" />
             </button>
           </div>
         </div>
@@ -160,14 +166,14 @@ export default function Navbar() {
 
       {/* Clean Mobile Drawer */}
       <div
-        className={`md:hidden fixed inset-0 z-[100] bg-base-a flex flex-col p-6 transition-all duration-300 ease-in-out ${
+        className={`md:hidden fixed inset-0 z-100 bg-base-a flex flex-col p-6 transition-all duration-300 ease-in-out ${
           mobileMenuOpen
             ? 'opacity-100 translate-x-0 pointer-events-auto visible'
             : 'opacity-0 translate-x-full pointer-events-none invisible'
         }`}
       >
         {/* Mobile Header */}
-        <div className="flex items-center justify-between pb-5 border-b border-base-c shrink-0">
+        <div className="flex items-center justify-between pb-5  shrink-0">
           <Link
             href="/"
             onClick={(e) => {
@@ -177,38 +183,38 @@ export default function Navbar() {
             className="flex items-center gap-3"
           >
             <Image
-              src="/logonobg.png"
+              src="/image.png"
               alt="Araa Soft Logo"
               width={140}
               height={45}
-              className="w-auto h-9 object-contain  invert"
+              className="w-auto h-9 object-contain"
               priority
             />
-            <span className="font-heading text-xl font-bold tracking-tight text-text-content">
+            <span className="font-heading text-3xl font-bold tracking-tight text-text-content">
               Araa Soft
             </span>
           </Link>
           <button
             type="button"
             onClick={() => setMobileMenuOpen(false)}
-            className="p-2 rounded-xl bg-base-b border border-base-c text-text-content hover:bg-base-c transition-colors cursor-pointer"
+            className="p-2 text-text-content border outline outline-white rounded-full hover:rotate-180 duration-300 cursor-pointer"
             aria-label="Close menu"
           >
-            <X weight="bold" className="w-6 h-6" />
+            <X weight="bold" className="w-8 h-8 rounded-full" />
           </button>
         </div>
 
         {/* Mobile Nav Links */}
-        <nav className="flex flex-col space-y-2 py-8 flex-1 overflow-y-auto">
+        <nav className="flex flex-col justify-center space-y-4 py-8 flex-1 overflow-y-auto">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
               onClick={(e) => handleMobileNavClick(e, link.href)}
-              className="font-heading text-xl font-bold text-text-content hover:text-primary-color transition-colors flex items-center justify-between py-3.5 border-b border-base-c/40"
+              className="group font-heading text-3xl font-bold text-text-content hover:text-primary-color transition-colors flex items-center justify-between py-3.5 border-b border-base-c/40"
             >
               <span>{link.name}</span>
-              <ArrowUpRight weight="bold" className="w-4 h-4 text-primary-color" />
+              <ArrowUpRight weight="bold" className="w-8 h-8 group-hover:text-primarry" />
             </Link>
           ))}
         </nav>

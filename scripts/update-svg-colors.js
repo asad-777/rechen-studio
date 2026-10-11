@@ -5,7 +5,7 @@ const path = require('path');
 const svgsDir = path.join(__dirname, '../public/svgs');
 
 // Get color from command line arguments or default to #f7fd04
-let targetColor = process.argv[2] || '#14C38E';
+let targetColor =  '#ABF993';
 
 // Ensure valid hex format
 if (!targetColor.startsWith('#')) {
@@ -22,7 +22,9 @@ const sourceColors = [
   '#6c63ff',
   '#f97316',
   '#ff8400',
-  '#00ffab'
+  '#00ffab',
+  '#14C38E',
+  '#090814'
 ];
 
 if (!fs.existsSync(svgsDir)) {

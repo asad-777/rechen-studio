@@ -38,7 +38,7 @@ export default function BrandsMarquee() {
     <section className=" py-10 sm:py-16 flex flex-col justify-center overflow-hidden bg-black border-y border-base-c relative w-fit">
       
       {/* Background Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[600px] h-[250px] bg-primary-color/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-150 h-62.5 bg-primary-color/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-screen mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-10 sm:space-y-14 relative z-10">
         
@@ -78,7 +78,7 @@ export default function BrandsMarquee() {
         `}</style>
         
         {/* Big Dual Marquee Streams */}
-        <div className="flex flex-col gap-6 sm:gap-8 [mask-image:linear-gradient(to_right,transparent,black_15%,black_85%,transparent)] py-2 w-full overflow-hidden">
+        <div className="flex flex-col gap-6 sm:gap-8 mask-[linear-gradient(to_right,transparent,black_15%,black_85%,transparent)] py-2 w-full overflow-hidden">
           
           {/* Row 1 - AI Tools Stream (Left) */}
           <div className="relative w-full overflow-hidden flex group">
@@ -99,10 +99,10 @@ export default function BrandsMarquee() {
                     />
                   </div>
                   <div className="text-left space-y-0.5">
-                    <span className="font-heading font-bold text-base sm:text-xl text-text-content group-hover/item:text-primary-color tracking-tight transition-colors duration-300 block">
+                    <span className="font-heading font-bold text-base sm:text-2xl text-text-content group-hover/item:text-primary-color tracking-tight transition-colors duration-300 block">
                       {tool.name}
                     </span>
-                    <span className="font-mono hidden text-[10px] sm:text-xs text-text-content/50 uppercase tracking-wider block">
+                    <span className="font-mono hidden sm:block text-[10px] sm:text-xs text-text-content/50 uppercase tracking-wider">
                       {tool.tag}
                     </span>
                   </div>
@@ -130,10 +130,10 @@ export default function BrandsMarquee() {
                     />
                   </div>
                   <div className="text-left space-y-0.5">
-                    <span className="font-heading font-bold text-base sm:text-xl text-text-content group-hover/item:text-primary-color tracking-tight transition-colors duration-300 block">
+                    <span className="font-heading font-bold text-base sm:text-2xl text-text-content group-hover/item:text-primary-color tracking-tight transition-colors duration-300 block">
                       {tool.name}
                     </span>
-                    <span className="font-mono text-[10px] hidden sm:text-xs text-text-content/50 uppercase tracking-wider block">
+                    <span className="font-mono text-[10px] hidden sm:block sm:text-xs text-text-content/50 uppercase tracking-wider">
                       {tool.tag}
                     </span>
                   </div>

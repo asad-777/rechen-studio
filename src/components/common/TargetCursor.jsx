@@ -6,7 +6,7 @@ import { gsap } from 'gsap';
 import { ArrowUpRight } from '@phosphor-icons/react';
 
 const TargetCursor = ({
-  targetSelector = '.cursor-target, input, textarea',
+  targetSelector = '.cursor-target, input, textarea, a, button',
   hideDefaultCursor = true,
 }) => {
   const dotRef = useRef(null);

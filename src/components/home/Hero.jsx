@@ -40,20 +40,20 @@ export default function Hero() {
         
         {/* Left Content */}
         <div className="flex flex-col space-y-6 lg:space-y-8 max-w-2xl text-center lg:text-left items-center lg:items-start">
-          <h1 className="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[1.05]">
-            Araa<span className="text-primary-color ml-3">Soft</span>
+          <h1 className="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight ">
+            Your Unfair Advantage
           </h1>
           
-          <p className="text-lg sm:text-xl md:text-2xl text-white/90 font-sans leading-relaxed">
-            We engineer high-converting digital platforms, automated lead capture, and Google local SEO dominance for contractors and trade leaders.
+          <p className="text-lg sm:text-base md:text-xl text-white/90 font-sans leading-relaxed">
+            Website, Google Maps listing and booked jobs, all handled. So your schedule stays full. Dominate your local market.
           </p>
 
           {/* Mobile Only Single CTA Button (Hidden on Desktop) */}
           <div className="pt-2 md:hidden">
-            <Link href="/contact-us">
+            <Link href="/contact-us" className='p-1 outline-2 outline-primary rounded-full flex justify-center items-ceter'>
               <button 
                 onClick={() => trackEvent('hero_cta_click', { label: 'Get In Touch', device: 'mobile' })}
-                className="cursor-target w-full sm:w-auto px-6 py-3 bg-primary-color hover:bg-primary-color/90 text-black font-mono text-sm font-bold uppercase tracking-wider rounded-full shadow-lg shadow-primary-color/20 flex items-center justify-center gap-2.5 transition-all duration-300 active:scale-95 cursor-pointer"
+                className="cursor-target w-full sm:w-auto px-6 py-3 bg-primary-color hover:bg-primary-color/90 text-black font-mono text-sm font-bold uppercase tracking-wider rounded-full flex items-center justify-center gap-2.5 transition-all duration-300 active:scale-95 cursor-pointer"
               >
                 <span className="flex items-center gap-1.5">
                   <PhoneCall weight="fill" className="w-4 h-4 text-black" />
@@ -67,7 +67,7 @@ export default function Hero() {
         </div>
 
         {/* Right Stats (Clean Minimal Typography matching design) */}
-        <div className="flex items-center gap-8 sm:gap-12 lg:gap-14 pt-4 lg:pt-0 shrink-0">
+        {/* <div className="flex items-center gap-8 sm:gap-12 lg:gap-14 pt-4 lg:pt-0 shrink-0">
           <div className="flex flex-col items-center justify-center text-center space-y-2.5">
             <span className="font-mono text-sm sm:text-base text-white/90 border-b border-white/30 pb-1.5 tracking-wide inline-block text-center">
               Niches
@@ -94,7 +94,7 @@ export default function Hero() {
               10+
             </span>
           </div>
-        </div>
+        </div> */}
 
       </div>
     </section>
