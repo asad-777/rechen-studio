@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight } from '@phosphor-icons/react';
+import { ArrowUpRight } from '@phosphor-icons/react';
 import { trackEvent } from '../../lib/analytics';
 
 export default function ContactCta() {
@@ -30,7 +30,7 @@ export default function ContactCta() {
         </div>
 
         {/* Side 2: Clean, Spacious Full-Scale CTA Content */}
-        <div className="flex flex-col justify-center items-center lg:items-start text-center lg:text-left p-8 sm:p-14 lg:p-20 xl:p-24 space-y-8 z-10">
+        <div className="flex flex-col justify-center items-center lg:items-start text-center lg:text-left p-8 sm:p-14 lg:p-20 xl:p-12 space-y-8 z-10">
           
           <h2 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-extrabold text-text-content tracking-tight leading-[1.08]">
             Ready to get <br />
@@ -41,21 +41,22 @@ export default function ContactCta() {
             Tell us about your business goals and service area. We will map out a custom web and local SEO engine to turn searchers into booked clients.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-4 pt-4 w-full sm:w-auto">
-            <Link
+          <div className="flex flex-col sm:flex-row sm:items-center justify-center lg:justify-start gap-8 pt-4">
+            
+            <div className="outline-primary rounded-full outline-2 p-2 py-3 "><Link
               href="/contact-us"
               onClick={() => trackEvent('contact_cta_click', { cta_label: 'Book a discovery call' })}
-              className="cursor-target px-9 py-4 rounded-full font-mono text-xs sm:text-sm font-bold uppercase tracking-wider bg-primary-color hover:bg-primary-color/90 text-black shadow-xl shadow-primary-color/20 text-center transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer"
+              className="cursor-target px-6 py-2 rounded-full font-mono text-xs sm:text-sm font-bold uppercase tracking-wider bg-primary-color hover:bg-primary-color/90 text-black  text-center transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer"
             >
               Book a discovery call
-            </Link>
+            </Link></div>
 
             <Link
               href="/services"
               onClick={() => trackEvent('contact_cta_click', { cta_label: 'Explore services' })}
-              className="cursor-target px-9 py-4 rounded-full font-mono text-xs sm:text-sm font-bold uppercase tracking-wider bg-base-b hover:bg-base-c border border-base-c hover:border-text-content/40 text-text-content hover:text-primary-color text-center transition-all duration-300 shadow-sm hover:scale-105 active:scale-95 cursor-pointer"
+              className="cursor-target px-7 py-3 rounded-full font-mono text-xs sm:text-sm font-bold uppercase tracking-wider bg-base-b hover:bg-base-c border border-base-c hover:border-text-content/40 text-text-content hover:text-primary-color text-center transition-all duration-300 shadow-sm hover:scale-105 active:scale-95 cursor-pointer"
             >
-              Explore services
+              Explore services <span><ArrowUpRight weight="bold" className="w-4 h-4 inline-block text-primary-color" /></span>
             </Link>
           </div>
 
