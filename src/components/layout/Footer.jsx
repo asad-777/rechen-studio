@@ -64,7 +64,7 @@ export default function Footer() {
   const footerLinks = [...sitemapLinks, ...otherLinks];
 
   const socials = [
-    { icon: WhatsappLogo, label: 'WhatsApp', href: 'https://wa.me/923090720077', color: '#25D366' },
+    { icon: WhatsappLogo, label: 'WhatsApp', href: 'https://wa.me/xxxxx', color: '#25D366' },
     { icon: EnvelopeSimple, label: 'Gmail', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=araasoft1%40gmail.com', color: '#EA4335' },
     { icon: InstagramLogo, label: 'Instagram', href: 'https://instagram.com/araasoft_tech', color: '#E4405F' },
     { icon: Globe, label: 'Website', href: 'https://araasoft.com', color: 'var(--primary-color)' },
