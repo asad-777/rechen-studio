@@ -8,6 +8,7 @@ import ProblemStatement from "../components/home/ProblemStatement";
 import WhoWeHelp from "../components/home/WhoWeHelp";
 import ServicesOverview from "../components/common/ServicesOverview";
 import ProcessSteps from "../components/process/ProcessSteps";
+import TestimonialsSection from "../components/common/TestimonialsSection";
 import FoundersSection from "../components/home/FoundersSection";
 import Faq from "../components/common/Faq";
 import ContactCta from "../components/common/ContactCta";
@@ -50,6 +51,8 @@ export default function Home() {
       {/* <AffiliationCarousel /> */}
       <ServicesOverview />
       <ProblemStatement />
+
+      <TestimonialsSection />
 
       {/* <WhoWeHelp /> */}
 

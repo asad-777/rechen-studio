@@ -49,7 +49,7 @@ function FlowingProblemItem({ item, index }) {
       {/* Text Column Container */}
       <div className={`space-y-4 ${isRight ? 'order-2 pl-3 sm:pl-6 md:pl-8 lg:pl-14' : 'order-1 pr-3 sm:pr-6 md:pr-8 lg:pr-14'}`}>
         {/* Headline with Highlight Keywords */}
-        <h3 className="font-heading text-lg sm:text-2xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
+        <h3 className="font-heading text-lg sm:text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight">
           {item.headlineSegments.map((segment, sIdx) => {
             const words = segment.text.split(' ');
             return words.map((word, wIdx) => {
@@ -90,7 +90,7 @@ function FlowingProblemItem({ item, index }) {
         </h3>
 
         {/* Flowing Body Text */}
-        <p className="font-sans text-xs sm:text-sm md:text-xl text-text-content leading-relaxed pt-2">
+        <p className="font-sans text-xs sm:text-sm md:text-lg text-text-content leading-relaxed pt-2">
           {bodyWords.map((word, idx) => {
             const wordThreshold = (idx / bodyWords.length) * 0.8;
             const active = progress >= wordThreshold;

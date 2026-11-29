@@ -3,8 +3,8 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
 import Newsletter from '../common/Newsletter';
+import { useSmoothHashScroll } from '../../lib/useSmoothHashScroll';
 import { 
   ArrowUp, 
   WhatsappLogo,
@@ -15,35 +15,7 @@ import {
 } from '@phosphor-icons/react';
 
 export default function Footer() {
-  const pathname = usePathname();
-
-  const scrollToTop = () => {
-    if (typeof window !== 'undefined') {
-      window.scrollTo({
-        top: 0,
-        left: 0,
-        behavior: 'smooth'
-      });
-      if (window.location.hash) {
-        window.history.pushState(null, '', window.location.pathname);
-      }
-    }
-  };
-
-  const handleLinkClick = (e, href) => {
-    if (href.includes('#')) {
-      const [targetPath, hash] = href.split('#');
-      const isCurrentPage = pathname === (targetPath || '/') || (pathname === '/' && targetPath === '') || targetPath === '';
-      if (isCurrentPage && hash) {
-        e.preventDefault();
-        const element = document.getElementById(hash);
-        if (element) {
-          element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          window.history.pushState(null, '', `#${hash}`);
-        }
-      }
-    }
-  };
+  const { handleHashClick, scrollToTop } = useSmoothHashScroll();
 
   const sitemapLinks = [
     { name: 'Home', href: '/' },
@@ -132,7 +104,7 @@ export default function Footer() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  onClick={(e) => handleLinkClick(e, link.href)}
+                  onClick={(e) => handleHashClick(e, link.href)}
                   className="cursor-target w-fit justify-self-center text-text-content/70 transition-all hover:translate-x-1 hover:text-primary-color sm:justify-self-start"
                 >
                   {link.name}

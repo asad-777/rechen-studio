@@ -45,10 +45,10 @@ function FlowingProcessStep({ step, index }) {
   return (
     <div
       ref={ref}
-      className="grid grid-cols-2 gap-4 md:gap-8 lg:gap-16 py-10 sm:py-14 relative z-10 items-center"
+      className="grid grid-cols-2 gap-4 md:gap-8 lg:gap-16 py-12 sm:py-20 relative z-10 items-center"
     >
-      <div className={`space-y-3.5 ${isRight ? 'order-2 pl-3 sm:pl-6 md:pl-8 lg:pl-12' : 'order-1 pr-3 sm:pr-6 md:pr-8 lg:pr-12'}`}>
-        <h3 className="font-heading text-sm sm:text-xl md:text-3xl font-bold tracking-tight leading-snug">
+      <div className={`space-y-4 ${isRight ? 'order-2 pl-3 sm:pl-6 md:pl-8 lg:pl-14' : 'order-1 pr-3 sm:pr-6 md:pr-8 lg:pr-14'}`}>
+        <h3 className="font-heading text-lg sm:text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight">
           {step.headlineSegments.map((segment, sIdx) => {
             const words = segment.text.split(' ');
             return words.map((word, wIdx) => {
@@ -63,7 +63,7 @@ function FlowingProcessStep({ step, index }) {
                     style={{
                       color: active ? 'var(--primary-color)' : 'rgba(20, 195, 142, 0.35)',
                       opacity,
-                      textShadow: active && progress > 0.5 ? '0 0 20px rgba(20, 195, 142, 0.4)' : 'none'
+                      textShadow: active && progress > 0.5 ? '0 0 24px rgba(20, 195, 142, 0.45)' : 'none'
                     }}
                   >
                     {word}
@@ -78,7 +78,7 @@ function FlowingProcessStep({ step, index }) {
                   style={{
                     color: active ? '#ffffff' : 'rgba(238, 238, 238, 0.25)',
                     opacity,
-                    textShadow: active && progress > 0.6 ? '0 0 20px rgba(255, 255, 255, 0.2)' : 'none'
+                    textShadow: active && progress > 0.6 ? '0 0 24px rgba(255, 255, 255, 0.25)' : 'none'
                   }}
                 >
                   {word}
@@ -88,7 +88,7 @@ function FlowingProcessStep({ step, index }) {
           })}
         </h3>
 
-        <p className="font-sans text-xs sm:text-sm md:text-base text-text-content leading-relaxed">
+        <p className="font-sans text-xs sm:text-sm md:text-lg text-text-content leading-relaxed pt-2">
           {descWords.map((word, idx) => {
             const wordThreshold = (idx / descWords.length) * 0.8;
             const active = progress >= wordThreshold;
@@ -99,7 +99,7 @@ function FlowingProcessStep({ step, index }) {
                 key={idx}
                 className="inline-block mr-[0.3em] transition-all duration-200 font-normal"
                 style={{
-                  color: active ? 'rgba(238, 238, 238, 0.9)' : 'rgba(238, 238, 238, 0.25)',
+                  color: active ? 'rgba(238, 238, 238, 0.95)' : 'rgba(238, 238, 238, 0.25)',
                   opacity
                 }}
               >
@@ -110,9 +110,9 @@ function FlowingProcessStep({ step, index }) {
         </p>
       </div>
 
-      <div className={`flex items-center justify-center ${isRight ? 'order-1 pr-3 sm:pr-6 md:pr-8 lg:pr-12' : 'order-2 pl-3 sm:pl-6 md:pl-8 lg:pl-12'}`}>
+      <div className={`flex items-center justify-center ${isRight ? 'order-1 pr-3 sm:pr-6 md:pr-8 lg:pr-14' : 'order-2 pl-3 sm:pl-6 md:pl-8 lg:pl-14'}`}>
         <div
-          className="w-full max-w-xs lg:max-w-sm h-48 lg:h-56 flex items-center justify-center transition-all duration-500 overflow-hidden"
+          className="w-full max-w-xs lg:max-w-sm h-52 lg:h-64 flex items-center justify-center transition-all duration-500 overflow-hidden"
           style={{
             opacity: 0.25 + 0.75 * progress,
             transform: `scale(${0.92 + 0.08 * progress})`
@@ -220,7 +220,7 @@ export default function ProcessSteps() {
         </div>
 
         <div ref={containerRef} className="relative">
-          <div className="absolute top-0 bottom-0 left-1/2 -translate-x-1/2 w-12 sm:w-16 md:w-24 lg:w-32 pointer-events-none z-0">
+          <div className="absolute top-0 bottom-0 left-1/2 -translate-x-1/2 w-12 sm:w-16 md:w-28 lg:w-36 pointer-events-none z-0">
             <svg
               className="w-full h-full"
               viewBox="0 0 100 1100"
@@ -229,7 +229,7 @@ export default function ProcessSteps() {
             >
               <defs>
                 <filter id="process-dot-glow" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="3" result="blur" />
+                  <feGaussianBlur stdDeviation="3.5" result="blur" />
                   <feMerge>
                     <feMergeNode in="blur" />
                     <feMergeNode in="SourceGraphic" />
@@ -247,7 +247,7 @@ export default function ProcessSteps() {
                   <path
                     d="M 50 10 C 25 180, 75 320, 50 480 C 25 640, 75 780, 50 940 C 30 1020, 60 1070, 50 1100"
                     stroke="#ffffff"
-                    strokeWidth="35"
+                    strokeWidth="40"
                     strokeLinecap="round"
                     fill="none"
                     pathLength="1200"
@@ -259,17 +259,17 @@ export default function ProcessSteps() {
               </defs>
               <path
                 d="M 50 10 C 25 180, 75 320, 50 480 C 25 640, 75 780, 50 940 C 30 1020, 60 1070, 50 1100"
-                stroke="rgba(255, 255, 255, 0.12)"
+                stroke="rgba(255, 255, 255, 0.15)"
                 strokeWidth="2.5"
-                strokeDasharray="3 12"
+                strokeDasharray="4 12"
                 strokeLinecap="round"
                 fill="none"
               />
               <path
                 d="M 50 10 C 25 180, 75 320, 50 480 C 25 640, 75 780, 50 940 C 30 1020, 60 1070, 50 1100"
                 stroke="#14C38E"
-                strokeWidth="3"
-                strokeDasharray="3 12"
+                strokeWidth="3.5"
+                strokeDasharray="4 12"
                 strokeLinecap="round"
                 fill="none"
                 mask="url(#process-reveal-mask)"
@@ -278,7 +278,7 @@ export default function ProcessSteps() {
             </svg>
           </div>
 
-          <div className="space-y-4 sm:space-y-8">
+          <div className="space-y-6 sm:space-y-12">
             {steps.map((step, idx) => (
               <FlowingProcessStep key={step.number} step={step} index={idx} />
             ))}

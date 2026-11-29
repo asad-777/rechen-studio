@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "alirezarezvani-senior-frontend": {
+      "version": "1.0.2",
+      "installedAt": "2026-10-19T12:42:45.054Z",
+      "platform": "gemini"
+    },
+    "alirezarezvani-ui-design-system": {
+      "version": "1.0.1",
+      "installedAt": "2026-10-19T12:42:58.707Z",
+      "platform": "gemini"
+    },
+    "anthropic-frontend-design": {
+      "version": "1.0.2",
+      "installedAt": "2026-10-19T12:43:06.358Z",
+      "platform": "gemini"
+    }
+  }
+}

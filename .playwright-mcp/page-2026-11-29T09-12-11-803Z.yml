@@ -1,0 +1,695 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - link "Araa Soft Logo Araa Soft" [ref=f4e4] [cursor=pointer]:
+        - /url: /
+        - img "Araa Soft Logo" [ref=f4e5]
+        - generic [ref=f4e6]: Araa Soft
+      - button "Open navigation menu" [ref=f4e8] [cursor=pointer]
+  - main [ref=f4e11]:
+    - heading [level=1] [ref=f4e14]: Loading...
+    - generic [ref=f4e16]:
+      - generic [ref=f4e22]:
+        - heading "Less Noise. More Signal." [level=1] [ref=f4e23]:
+          - generic [ref=f4e24]: Less Noise.
+          - generic [ref=f4e25]: More Signal.
+        - paragraph [ref=f4e26]: We build custom websites, and the AI 360 that answers every enquiry behind them. It replies while you're still on the tools, follows up until the job is booked, and puts it on your calendar.
+        - link "Get a Quote" [ref=f4e28] [cursor=pointer]:
+          - /url: /contact-us
+      - generic [ref=f4e32]:
+        - generic [ref=f4e33]:
+          - heading "What we bring to the table" [level=2] [ref=f4e35]
+          - link "See All Service" [ref=f4e36] [cursor=pointer]:
+            - /url: /services
+        - generic [ref=f4e40]:
+          - generic [ref=f4e41]:
+            - generic [ref=f4e42]:
+              - img "Custom Coded Websites illustration" [ref=f4e44]
+              - heading "Custom Coded Websites" [level=3] [ref=f4e45]
+            - list [ref=f4e47]:
+              - listitem [ref=f4e48]:
+                - generic [ref=f4e49]: ◈ Insane Mobile Load Times
+              - listitem [ref=f4e50]:
+                - generic [ref=f4e51]: ◈ Targeted Zip-Code Landing Pages
+              - listitem [ref=f4e52]:
+                - generic [ref=f4e53]: ◈ Booking Funnels & Lead Generation
+          - generic [ref=f4e54]:
+            - generic [ref=f4e55]:
+              - img "Local & Ai SEO illustration" [ref=f4e57]
+              - heading "Local & Ai SEO" [level=3] [ref=f4e58]
+            - list [ref=f4e60]:
+              - listitem [ref=f4e61]:
+                - generic [ref=f4e62]: ◈ Google Buisness Optimization
+              - listitem [ref=f4e63]:
+                - generic [ref=f4e64]: ◈ Long Short Keyword Ranking
+              - listitem [ref=f4e65]:
+                - generic [ref=f4e66]: ◈ Faq, Schema Markups & AIO
+          - generic [ref=f4e67]:
+            - generic [ref=f4e68]:
+              - img "AI Chatbots & Integrations illustration" [ref=f4e70]
+              - heading "AI Chatbots & Integrations" [level=3] [ref=f4e71]
+            - list [ref=f4e73]:
+              - listitem [ref=f4e74]:
+                - generic [ref=f4e75]: ◈ Latest AI Tech Integration
+              - listitem [ref=f4e76]:
+                - generic [ref=f4e77]: ◈ 24/7 AI Customer Support
+              - listitem [ref=f4e78]:
+                - generic [ref=f4e79]: ◈ AI Insights and Analytics
+      - generic [ref=f4e81]:
+        - heading "Why Most Contractors Are Leaking High-Ticket Jobs" [level=2] [ref=f4e83]
+        - generic [ref=f4e85]:
+          - generic [ref=f4e86]:
+            - generic [ref=f4e87]:
+              - heading "Zero Web Presence or Dead Socials." [level=3] [ref=f4e88]:
+                - generic [ref=f4e89]: Zero
+                - generic [ref=f4e90]: Web
+                - generic [ref=f4e91]: Presence
+                - generic [ref=f4e92]: or
+                - generic [ref=f4e93]: Dead
+                - generic [ref=f4e94]: Socials.
+              - paragraph [ref=f4e95]:
+                - generic [ref=f4e96]: Relying
+                - generic [ref=f4e97]: strictly
+                - generic [ref=f4e98]: "on"
+                - generic [ref=f4e99]: an
+                - generic [ref=f4e100]: abandoned
+                - generic [ref=f4e101]: Facebook
+                - generic [ref=f4e102]: page
+                - generic [ref=f4e103]: or
+                - generic [ref=f4e104]: word-of-mouth.
+                - generic [ref=f4e105]: When
+                - generic [ref=f4e106]: high-ticket
+                - generic [ref=f4e107]: homeowners
+                - generic [ref=f4e108]: search
+                - generic [ref=f4e109]: for
+                - generic [ref=f4e110]: you
+                - generic [ref=f4e111]: "on"
+                - generic [ref=f4e112]: Google,
+                - generic [ref=f4e113]: your
+                - generic [ref=f4e114]: competitors
+                - generic [ref=f4e115]: take
+                - generic [ref=f4e116]: the
+                - generic [ref=f4e117]: call
+                - generic [ref=f4e118]: simply
+                - generic [ref=f4e119]: because
+                - generic [ref=f4e120]: they
+                - generic [ref=f4e121]: look
+                - generic [ref=f4e122]: legitimate.
+            - generic [ref=f4e124]:
+              - img "Problem Illustration"
+          - generic [ref=f4e125]:
+            - generic [ref=f4e126]:
+              - heading "Broken Lovable & Wordpress Pages." [level=3] [ref=f4e127]:
+                - generic [ref=f4e128]: Broken
+                - generic [ref=f4e129]: Lovable
+                - generic [ref=f4e130]: "&"
+                - generic [ref=f4e131]: Wordpress
+                - generic [ref=f4e132]: Pages.
+              - paragraph [ref=f4e133]:
+                - generic [ref=f4e134]: Buggy
+                - generic [ref=f4e135]: single-page
+                - generic [ref=f4e136]: websites
+                - generic [ref=f4e137]: that
+                - generic [ref=f4e138]: load
+                - generic [ref=f4e139]: in
+                - generic [ref=f4e140]: 5+
+                - generic [ref=f4e141]: seconds,
+                - generic [ref=f4e142]: break
+                - generic [ref=f4e143]: "on"
+                - generic [ref=f4e144]: mobile
+                - generic [ref=f4e145]: devices,
+                - generic [ref=f4e146]: and
+                - generic [ref=f4e147]: have
+                - generic [ref=f4e148]: broken
+                - generic [ref=f4e149]: contact
+                - generic [ref=f4e150]: forms
+                - generic [ref=f4e151]: where
+                - generic [ref=f4e152]: submitted
+                - generic [ref=f4e153]: quote
+                - generic [ref=f4e154]: requests
+                - generic [ref=f4e155]: vanish
+                - generic [ref=f4e156]: into
+                - generic [ref=f4e157]: thin
+                - generic [ref=f4e158]: air.
+            - generic [ref=f4e160]:
+              - img "Problem Illustration"
+          - generic [ref=f4e161]:
+            - generic [ref=f4e162]:
+              - heading "Losing $1000+ High-Ticket Jobs." [level=3] [ref=f4e163]:
+                - generic [ref=f4e164]: Losing
+                - generic [ref=f4e165]: $1000+
+                - generic [ref=f4e166]: High-Ticket
+                - generic [ref=f4e167]: Jobs.
+              - paragraph [ref=f4e168]:
+                - generic [ref=f4e169]: When
+                - generic [ref=f4e170]: commercial
+                - generic [ref=f4e171]: clients
+                - generic [ref=f4e172]: or
+                - generic [ref=f4e173]: homeowners
+                - generic [ref=f4e174]: want
+                - generic [ref=f4e175]: roofing,
+                - generic [ref=f4e176]: remodeling,
+                - generic [ref=f4e177]: or
+                - generic [ref=f4e178]: electrical
+                - generic [ref=f4e179]: work,
+                - generic [ref=f4e180]: an
+                - generic [ref=f4e181]: amateur
+                - generic [ref=f4e182]: digital
+                - generic [ref=f4e183]: presence
+                - generic [ref=f4e184]: instantly
+                - generic [ref=f4e185]: destroys
+                - generic [ref=f4e186]: trust
+                - generic [ref=f4e187]: before
+                - generic [ref=f4e188]: you
+                - generic [ref=f4e189]: even
+                - generic [ref=f4e190]: quote.
+            - generic [ref=f4e192]:
+              - img "Problem Illustration"
+      - generic [ref=f4e195]:
+        - generic [ref=f4e196]:
+          - heading "What clients say" [level=2] [ref=f4e197]
+          - generic [ref=f4e198]:
+            - article [ref=f4e199]:
+              - generic [ref=f4e201]:
+                - generic [ref=f4e202]: DW
+                - generic [ref=f4e203]:
+                  - generic [ref=f4e204]:
+                    - text: Dan Whitcombe
+                    - img "Verified account" [ref=f4e205]
+                  - generic [ref=f4e207]: "@whitcombeplumb"
+              - generic [ref=f4e210]: Site went live six weeks ago. The phone hasn't stopped since. Should've done it two years ago.
+              - generic [ref=f4e211]:
+                - generic [ref=f4e212]:
+                  - generic [ref=f4e213]: Dan Whitcombe
+                  - generic [ref=f4e214]: Today 21:14
+                - generic [ref=f4e215]:
+                  - generic [ref=f4e216]: All done — booking form's live and the AI replies in about 10 seconds.
+                  - generic [ref=f4e217]: Got two jobs off the site this week, both booked through the form.
+                  - generic [ref=f4e218]: And it answered a bloke at 11pm while I was asleep. He's coming Tuesday.
+              - generic [ref=f4e219]: Posted 14 Nov
+            - article [ref=f4e220]:
+              - generic [ref=f4e222]:
+                - generic [ref=f4e223]: MB
+                - generic [ref=f4e224]:
+                  - generic [ref=f4e225]:
+                    - text: Marcus Bell
+                    - img "Verified account" [ref=f4e226]
+                  - generic [ref=f4e228]: "@bellelectrical"
+              - generic [ref=f4e231]: Been live a month. 19 enquiries and 6 jobs booked. The old site gave me two a month.
+              - generic [ref=f4e232]:
+                - generic [ref=f4e233]:
+                  - generic [ref=f4e234]: Marcus Bell
+                  - generic [ref=f4e235]: Today 20:06
+                - generic [ref=f4e236]:
+                  - generic [ref=f4e237]: Your listing's verified now, so you show up in the map pack.
+                  - generic [ref=f4e238]: Someone rang me Sunday night off the site. Sunday.
+                  - generic [ref=f4e239]: Never had that happen in eighteen years.
+              - generic [ref=f4e240]: Posted 2 Nov
+        - generic [ref=f4e242]:
+          - generic [ref=f4e243]:
+            - generic [ref=f4e244]: "38"
+            - generic [ref=f4e245]: customers satisfied
+          - generic [ref=f4e246]:
+            - generic [ref=f4e247]: "52"
+            - generic [ref=f4e248]: projects done
+          - generic [ref=f4e249]:
+            - generic [ref=f4e250]: "60"
+            - generic [ref=f4e251]: designs done
+      - generic [ref=f4e253]:
+        - generic [ref=f4e254]:
+          - heading "Work All Day. Wake Up to Jobs." [level=2] [ref=f4e255]
+          - paragraph [ref=f4e256]: Here is what a normal morning looks like once your website, Google listing and chatbot are working for you.
+        - generic [ref=f4e258]:
+          - generic [ref=f4e259]:
+            - generic [ref=f4e260]:
+              - heading "You're on the job. Someone nearby searches Google." [level=3] [ref=f4e261]:
+                - generic [ref=f4e262]: You're
+                - generic [ref=f4e263]: "on"
+                - generic [ref=f4e264]: the
+                - generic [ref=f4e265]: job.
+                - generic [ref=f4e266]: Someone
+                - generic [ref=f4e267]: nearby
+                - generic [ref=f4e268]: searches
+                - generic [ref=f4e269]: Google.
+              - paragraph [ref=f4e270]:
+                - generic [ref=f4e271]: Hands
+                - generic [ref=f4e272]: full,
+                - generic [ref=f4e273]: phone
+                - generic [ref=f4e274]: in
+                - generic [ref=f4e275]: your
+                - generic [ref=f4e276]: pocket.
+                - generic [ref=f4e277]: You
+                - generic [ref=f4e278]: are
+                - generic [ref=f4e279]: not
+                - generic [ref=f4e280]: thinking
+                - generic [ref=f4e281]: about
+                - generic [ref=f4e282]: marketing.
+                - generic [ref=f4e283]: Nearby,
+                - generic [ref=f4e284]: someone
+                - generic [ref=f4e285]: needs
+                - generic [ref=f4e286]: what
+                - generic [ref=f4e287]: you
+                - generic [ref=f4e288]: do,
+                - generic [ref=f4e289]: and
+                - generic [ref=f4e290]: they
+                - generic [ref=f4e291]: need
+                - generic [ref=f4e292]: it
+                - generic [ref=f4e293]: today.
+            - generic [ref=f4e295]:
+              - img "Step 01 illustration"
+          - generic [ref=f4e296]:
+            - generic [ref=f4e297]:
+              - heading "They find your listing on Google Maps." [level=3] [ref=f4e298]:
+                - generic [ref=f4e299]: They
+                - generic [ref=f4e300]: find
+                - generic [ref=f4e301]: your
+                - generic [ref=f4e302]: listing
+                - generic [ref=f4e303]: "on"
+                - generic [ref=f4e304]: Google
+                - generic [ref=f4e305]: Maps.
+              - paragraph [ref=f4e306]:
+                - generic [ref=f4e307]: Your
+                - generic [ref=f4e308]: photos,
+                - generic [ref=f4e309]: hours
+                - generic [ref=f4e310]: and
+                - generic [ref=f4e311]: reviews
+                - generic [ref=f4e312]: make
+                - generic [ref=f4e313]: it
+                - generic [ref=f4e314]: easy
+                - generic [ref=f4e315]: for
+                - generic [ref=f4e316]: them
+                - generic [ref=f4e317]: to
+                - generic [ref=f4e318]: choose
+                - generic [ref=f4e319]: you
+                - generic [ref=f4e320]: and
+                - generic [ref=f4e321]: tap
+                - generic [ref=f4e322]: to
+                - generic [ref=f4e323]: call.
+            - generic [ref=f4e325]:
+              - img "Step 02 illustration"
+          - generic [ref=f4e326]:
+            - generic [ref=f4e327]:
+              - heading "They open your website. Your chatbot answers." [level=3] [ref=f4e328]:
+                - generic [ref=f4e329]: They
+                - generic [ref=f4e330]: open
+                - generic [ref=f4e331]: your
+                - generic [ref=f4e332]: website.
+                - generic [ref=f4e333]: Your
+                - generic [ref=f4e334]: chatbot
+                - generic [ref=f4e335]: answers.
+              - paragraph [ref=f4e336]:
+                - generic [ref=f4e337]: Your
+                - generic [ref=f4e338]: site
+                - generic [ref=f4e339]: loads
+                - generic [ref=f4e340]: fast
+                - generic [ref=f4e341]: "on"
+                - generic [ref=f4e342]: their
+                - generic [ref=f4e343]: phone
+                - generic [ref=f4e344]: and
+                - generic [ref=f4e345]: shows
+                - generic [ref=f4e346]: your
+                - generic [ref=f4e347]: real
+                - generic [ref=f4e348]: work.
+                - generic [ref=f4e349]: The
+                - generic [ref=f4e350]: chatbot
+                - generic [ref=f4e351]: answers
+                - generic [ref=f4e352]: questions
+                - generic [ref=f4e353]: about
+                - generic [ref=f4e354]: your
+                - generic [ref=f4e355]: service
+                - generic [ref=f4e356]: area,
+                - generic [ref=f4e357]: rough
+                - generic [ref=f4e358]: pricing
+                - generic [ref=f4e359]: and
+                - generic [ref=f4e360]: availability
+                - generic [ref=f4e361]: while
+                - generic [ref=f4e362]: you
+                - generic [ref=f4e363]: work.
+            - generic [ref=f4e365]:
+              - img "Step 03 illustration"
+          - generic [ref=f4e366]:
+            - generic [ref=f4e367]:
+              - heading "A quote request lands on your phone." [level=3] [ref=f4e368]:
+                - generic [ref=f4e369]: A
+                - generic [ref=f4e370]: quote
+                - generic [ref=f4e371]: request
+                - generic [ref=f4e372]: lands
+                - generic [ref=f4e373]: "on"
+                - generic [ref=f4e374]: your
+                - generic [ref=f4e375]: phone.
+              - paragraph [ref=f4e376]:
+                - generic [ref=f4e377]: You
+                - generic [ref=f4e378]: get
+                - generic [ref=f4e379]: their
+                - generic [ref=f4e380]: name,
+                - generic [ref=f4e381]: number
+                - generic [ref=f4e382]: and
+                - generic [ref=f4e383]: what
+                - generic [ref=f4e384]: they
+                - generic [ref=f4e385]: need,
+                - generic [ref=f4e386]: without
+                - generic [ref=f4e387]: stopping
+                - generic [ref=f4e388]: the
+                - generic [ref=f4e389]: job.
+            - generic [ref=f4e391]:
+              - img "Step 04 illustration"
+        - generic [ref=f4e392]:
+          - generic [ref=f4e393]:
+            - heading "Prefer a quick walkthrough before committing?" [level=4] [ref=f4e394]
+            - paragraph [ref=f4e395]: We'll show you live client results and our exact sprint schedule in 15 minutes.
+          - generic [ref=f4e396]:
+            - img "Walkthrough demonstration illustration"
+          - link "Book 15-Min Walkthrough" [ref=f4e397] [cursor=pointer]:
+            - /url: /contact-us
+      - generic [ref=f4e399]:
+        - generic [ref=f4e400]:
+          - generic [ref=f4e401]:
+            - paragraph [ref=f4e402]: Built to bring in work
+            - heading "Every part works harder." [level=2] [ref=f4e403]
+          - paragraph [ref=f4e404]: A connected online presence that helps nearby customers find you, trust your work and get in touch.
+        - generic [ref=f4e405]:
+          - generic [ref=f4e409]:
+            - generic [ref=f4e410]:
+              - paragraph [ref=f4e411]: Direct response
+              - heading "From Maps to a call" [level=3] [ref=f4e412]
+            - generic [ref=f4e413]:
+              - generic [ref=f4e414]: 1 tap
+              - paragraph [ref=f4e415]: Photos, hours and reviews beside a direct way to reach you.
+          - generic [ref=f4e419]:
+            - generic [ref=f4e420]:
+              - paragraph [ref=f4e421]: Your work, up front
+              - heading "Made for mobile" [level=3] [ref=f4e422]
+            - generic [ref=f4e423]:
+              - generic [ref=f4e424]: On their screen
+              - paragraph [ref=f4e425]: Fast pages put your projects in front of customers wherever they are.
+          - generic [ref=f4e429]:
+            - generic [ref=f4e430]:
+              - paragraph [ref=f4e431]: Local discovery
+              - heading "Be found nearby" [level=3] [ref=f4e432]
+            - generic [ref=f4e433]:
+              - generic [ref=f4e434]: Maps
+              - paragraph [ref=f4e435]: Show up when nearby customers search for your services.
+          - generic [ref=f4e439]:
+            - generic [ref=f4e440]:
+              - paragraph [ref=f4e441]: Always useful
+              - heading "While you work" [level=3] [ref=f4e442]
+            - generic [ref=f4e443]:
+              - generic [ref=f4e444]: Answers
+              - paragraph [ref=f4e445]: The chatbot handles service area, pricing and availability.
+          - generic [ref=f4e449]:
+            - generic [ref=f4e450]:
+              - paragraph [ref=f4e451]: Lead delivery
+              - heading "Requests to your phone" [level=3] [ref=f4e452]
+            - generic [ref=f4e453]:
+              - generic [ref=f4e454]: Quote
+              - paragraph [ref=f4e455]: Name, number and what they need, without stopping the job.
+          - generic [ref=f4e459]:
+            - generic [ref=f4e460]:
+              - paragraph [ref=f4e461]: Your business. Your assets.
+              - heading "No lock-in" [level=3] [ref=f4e462]
+            - generic [ref=f4e463]:
+              - generic [ref=f4e464]: All yours
+              - paragraph [ref=f4e465]: Your website, listing and content stay yours.
+      - generic [ref=f4e467]:
+        - heading "Integrated With AI & Popular Platforms" [level=2] [ref=f4e469]
+        - generic [ref=f4e470]:
+          - generic [ref=f4e472]:
+            - generic [ref=f4e473] [cursor=pointer]:
+              - img "OpenAI logo" [ref=f4e475]
+              - generic [ref=f4e476]: OpenAI
+            - generic [ref=f4e478] [cursor=pointer]:
+              - img "ChatGPT logo" [ref=f4e480]
+              - generic [ref=f4e481]: ChatGPT
+            - generic [ref=f4e483] [cursor=pointer]:
+              - img "Claude logo" [ref=f4e485]
+              - generic [ref=f4e486]: Claude
+            - generic [ref=f4e488] [cursor=pointer]:
+              - img "Perplexity AI logo" [ref=f4e490]
+              - generic [ref=f4e491]: Perplexity AI
+            - generic [ref=f4e493] [cursor=pointer]:
+              - img "Google Gemini logo" [ref=f4e495]
+              - generic [ref=f4e496]: Google Gemini
+            - generic [ref=f4e498] [cursor=pointer]:
+              - img "Midjourney logo" [ref=f4e500]
+              - generic [ref=f4e501]: Midjourney
+            - generic [ref=f4e503] [cursor=pointer]:
+              - img "Cursor AI logo" [ref=f4e505]
+              - generic [ref=f4e506]: Cursor AI
+            - generic [ref=f4e508] [cursor=pointer]:
+              - img "ElevenLabs logo" [ref=f4e510]
+              - generic [ref=f4e511]: ElevenLabs
+            - generic [ref=f4e513] [cursor=pointer]:
+              - img "Make logo" [ref=f4e515]
+              - generic [ref=f4e516]: Make
+            - generic [ref=f4e518] [cursor=pointer]:
+              - img "v0 logo" [ref=f4e520]
+              - generic [ref=f4e521]: v0
+            - generic [ref=f4e523] [cursor=pointer]:
+              - img "OpenAI logo" [ref=f4e525]
+              - generic [ref=f4e526]: OpenAI
+            - generic [ref=f4e528] [cursor=pointer]:
+              - img "ChatGPT logo" [ref=f4e530]
+              - generic [ref=f4e531]: ChatGPT
+            - generic [ref=f4e533] [cursor=pointer]:
+              - img "Claude logo" [ref=f4e535]
+              - generic [ref=f4e536]: Claude
+            - generic [ref=f4e538] [cursor=pointer]:
+              - img "Perplexity AI logo" [ref=f4e540]
+              - generic [ref=f4e541]: Perplexity AI
+            - generic [ref=f4e543] [cursor=pointer]:
+              - img "Google Gemini logo" [ref=f4e545]
+              - generic [ref=f4e546]: Google Gemini
+            - generic [ref=f4e548] [cursor=pointer]:
+              - img "Midjourney logo" [ref=f4e550]
+              - generic [ref=f4e551]: Midjourney
+            - generic [ref=f4e553] [cursor=pointer]:
+              - img "Cursor AI logo" [ref=f4e555]
+              - generic [ref=f4e556]: Cursor AI
+            - generic [ref=f4e558] [cursor=pointer]:
+              - img "ElevenLabs logo" [ref=f4e560]
+              - generic [ref=f4e561]: ElevenLabs
+            - generic [ref=f4e563] [cursor=pointer]:
+              - img "Make logo" [ref=f4e565]
+              - generic [ref=f4e566]: Make
+            - generic [ref=f4e568] [cursor=pointer]:
+              - img "v0 logo" [ref=f4e570]
+              - generic [ref=f4e571]: v0
+            - generic [ref=f4e573] [cursor=pointer]:
+              - img "OpenAI logo" [ref=f4e575]
+              - generic [ref=f4e576]: OpenAI
+            - generic [ref=f4e578] [cursor=pointer]:
+              - img "ChatGPT logo" [ref=f4e580]
+              - generic [ref=f4e581]: ChatGPT
+            - generic [ref=f4e583] [cursor=pointer]:
+              - img "Claude logo" [ref=f4e585]
+              - generic [ref=f4e586]: Claude
+            - generic [ref=f4e588] [cursor=pointer]:
+              - img "Perplexity AI logo" [ref=f4e590]
+              - generic [ref=f4e591]: Perplexity AI
+            - generic [ref=f4e593] [cursor=pointer]:
+              - img "Google Gemini logo" [ref=f4e595]
+              - generic [ref=f4e596]: Google Gemini
+            - generic [ref=f4e598] [cursor=pointer]:
+              - img "Midjourney logo" [ref=f4e600]
+              - generic [ref=f4e601]: Midjourney
+            - generic [ref=f4e603] [cursor=pointer]:
+              - img "Cursor AI logo" [ref=f4e605]
+              - generic [ref=f4e606]: Cursor AI
+            - generic [ref=f4e608] [cursor=pointer]:
+              - img "ElevenLabs logo" [ref=f4e610]
+              - generic [ref=f4e611]: ElevenLabs
+            - generic [ref=f4e613] [cursor=pointer]:
+              - img "Make logo" [ref=f4e615]
+              - generic [ref=f4e616]: Make
+            - generic [ref=f4e618] [cursor=pointer]:
+              - img "v0 logo" [ref=f4e620]
+              - generic [ref=f4e621]: v0
+          - generic [ref=f4e624]:
+            - generic [ref=f4e625] [cursor=pointer]:
+              - img "Next.js logo" [ref=f4e627]
+              - generic [ref=f4e628]: Next.js
+            - generic [ref=f4e630] [cursor=pointer]:
+              - img "Vercel logo" [ref=f4e632]
+              - generic [ref=f4e633]: Vercel
+            - generic [ref=f4e635] [cursor=pointer]:
+              - img "Stripe logo" [ref=f4e637]
+              - generic [ref=f4e638]: Stripe
+            - generic [ref=f4e640] [cursor=pointer]:
+              - img "AWS Cloud logo" [ref=f4e642]
+              - generic [ref=f4e643]: AWS Cloud
+            - generic [ref=f4e645] [cursor=pointer]:
+              - img "Google Cloud logo" [ref=f4e647]
+              - generic [ref=f4e648]: Google Cloud
+            - generic [ref=f4e650] [cursor=pointer]:
+              - img "Cloudflare logo" [ref=f4e652]
+              - generic [ref=f4e653]: Cloudflare
+            - generic [ref=f4e655] [cursor=pointer]:
+              - img "GitHub logo" [ref=f4e657]
+              - generic [ref=f4e658]: GitHub
+            - generic [ref=f4e660] [cursor=pointer]:
+              - img "Supabase logo" [ref=f4e662]
+              - generic [ref=f4e663]: Supabase
+            - generic [ref=f4e665] [cursor=pointer]:
+              - img "Tailwind CSS logo" [ref=f4e667]
+              - generic [ref=f4e668]: Tailwind CSS
+            - generic [ref=f4e670] [cursor=pointer]:
+              - img "Resend logo" [ref=f4e672]
+              - generic [ref=f4e673]: Resend
+            - generic [ref=f4e675] [cursor=pointer]:
+              - img "Next.js logo" [ref=f4e677]
+              - generic [ref=f4e678]: Next.js
+            - generic [ref=f4e680] [cursor=pointer]:
+              - img "Vercel logo" [ref=f4e682]
+              - generic [ref=f4e683]: Vercel
+            - generic [ref=f4e685] [cursor=pointer]:
+              - img "Stripe logo" [ref=f4e687]
+              - generic [ref=f4e688]: Stripe
+            - generic [ref=f4e690] [cursor=pointer]:
+              - img "AWS Cloud logo" [ref=f4e692]
+              - generic [ref=f4e693]: AWS Cloud
+            - generic [ref=f4e695] [cursor=pointer]:
+              - img "Google Cloud logo" [ref=f4e697]
+              - generic [ref=f4e698]: Google Cloud
+            - generic [ref=f4e700] [cursor=pointer]:
+              - img "Cloudflare logo" [ref=f4e702]
+              - generic [ref=f4e703]: Cloudflare
+            - generic [ref=f4e705] [cursor=pointer]:
+              - img "GitHub logo" [ref=f4e707]
+              - generic [ref=f4e708]: GitHub
+            - generic [ref=f4e710] [cursor=pointer]:
+              - img "Supabase logo" [ref=f4e712]
+              - generic [ref=f4e713]: Supabase
+            - generic [ref=f4e715] [cursor=pointer]:
+              - img "Tailwind CSS logo" [ref=f4e717]
+              - generic [ref=f4e718]: Tailwind CSS
+            - generic [ref=f4e720] [cursor=pointer]:
+              - img "Resend logo" [ref=f4e722]
+              - generic [ref=f4e723]: Resend
+            - generic [ref=f4e725] [cursor=pointer]:
+              - img "Next.js logo" [ref=f4e727]
+              - generic [ref=f4e728]: Next.js
+            - generic [ref=f4e730] [cursor=pointer]:
+              - img "Vercel logo" [ref=f4e732]
+              - generic [ref=f4e733]: Vercel
+            - generic [ref=f4e735] [cursor=pointer]:
+              - img "Stripe logo" [ref=f4e737]
+              - generic [ref=f4e738]: Stripe
+            - generic [ref=f4e740] [cursor=pointer]:
+              - img "AWS Cloud logo" [ref=f4e742]
+              - generic [ref=f4e743]: AWS Cloud
+            - generic [ref=f4e745] [cursor=pointer]:
+              - img "Google Cloud logo" [ref=f4e747]
+              - generic [ref=f4e748]: Google Cloud
+            - generic [ref=f4e750] [cursor=pointer]:
+              - img "Cloudflare logo" [ref=f4e752]
+              - generic [ref=f4e753]: Cloudflare
+            - generic [ref=f4e755] [cursor=pointer]:
+              - img "GitHub logo" [ref=f4e757]
+              - generic [ref=f4e758]: GitHub
+            - generic [ref=f4e760] [cursor=pointer]:
+              - img "Supabase logo" [ref=f4e762]
+              - generic [ref=f4e763]: Supabase
+            - generic [ref=f4e765] [cursor=pointer]:
+              - img "Tailwind CSS logo" [ref=f4e767]
+              - generic [ref=f4e768]: Tailwind CSS
+            - generic [ref=f4e770] [cursor=pointer]:
+              - img "Resend logo" [ref=f4e772]
+              - generic [ref=f4e773]: Resend
+      - generic [ref=f4e776]:
+        - generic [ref=f4e777]:
+          - heading "Frequently Asked Questions" [level=2] [ref=f4e778]
+          - paragraph [ref=f4e779]: Clear answers for contractors, trades, and service business owners.
+        - generic [ref=f4e780]:
+          - generic [ref=f4e781]:
+            - button "01. Why should I choose custom Next.js engineering over Lovable, Wix, or WordPress?" [expanded] [ref=f4e782] [cursor=pointer]
+            - generic [ref=f4e787]: Platforms like Wix and WordPress or generic Lovable AI templates are bloated, load slowly on mobile phones (5-8 seconds), and constantly break when plugins conflict. We engineer custom Next.js web applications that load in under 1 second, rank significantly higher on Google Local Search, and never crash.
+          - generic [ref=f4e789]:
+            - button "02. How do new customer quote requests and phone calls reach me?" [ref=f4e790] [cursor=pointer]
+            - generic: Directly to your phone! Every quote form and booking trigger connects instantly to your SMS number, WhatsApp, and email with full customer details (name, phone, address, project type). You can also sync directly with ServiceTitan, Housecall Pro, Jobber, or Google Calendar.
+          - generic [ref=f4e796]:
+            - button "03. How long does a complete website build and deployment take?" [ref=f4e797] [cursor=pointer]
+            - generic: Most contractor builds launch in just 7 to 14 business days. Because we operate with dedicated sprint teams and zero bureaucratic fluff, we handle design, copywriting, lead capture integration, and domain setup rapidly without taking up your valuable time.
+          - generic [ref=f4e803]:
+            - button "04. What if I already own a domain name and an existing website?" [ref=f4e804] [cursor=pointer]
+            - generic: We handle 100% of the technical heavy lifting. We safely migrate your existing domain, set up proper 301 redirects so you don't lose any existing SEO rankings, and deploy your new platform with zero downtime for your business.
+          - generic [ref=f4e810]:
+            - button "05. Do I own my code, website, and digital assets 100%?" [ref=f4e811] [cursor=pointer]
+            - generic: Yes, completely. Unlike predatory marketing agencies that lock your website behind monthly hostage fees, you retain 100% full intellectual property and code ownership of your digital assets upon completion.
+        - generic [ref=f4e817]:
+          - generic [ref=f4e819]:
+            - heading "Have a specific question about your trade?" [level=4] [ref=f4e820]
+            - paragraph [ref=f4e821]: Talk directly with our lead architects. No pushy sales reps.
+          - link "Book A 15-Min Call" [ref=f4e823] [cursor=pointer]:
+            - /url: /contact-us
+      - generic [ref=f4e825]:
+        - img "Why wait when others are converting? Get a digital presence now and start capturing more clients." [ref=f4e827]
+        - generic [ref=f4e828]:
+          - heading "Ready to get started?" [level=2] [ref=f4e829]
+          - paragraph [ref=f4e830]: Tell us about your business goals and service area. We will map out a custom web and local SEO engine to turn searchers into booked clients.
+          - generic [ref=f4e831]:
+            - link "Book a discovery call" [ref=f4e833] [cursor=pointer]:
+              - /url: /contact-us
+            - link "Explore services" [ref=f4e834] [cursor=pointer]:
+              - /url: /services
+  - contentinfo [ref=f4e838]:
+    - generic [ref=f4e839]:
+      - region "Studio Newsletter" [ref=f4e840]:
+        - generic [ref=f4e842]:
+          - generic [ref=f4e843]:
+            - heading "Subscribe to our Newsletter" [level=3] [ref=f4e844]
+            - paragraph [ref=f4e845]: SEO mechanics, conversion funnels, and modern tech updates delivered monthly.
+          - generic [ref=f4e847]:
+            - textbox "Enter your email..." [ref=f4e848]
+            - button "Join" [ref=f4e849] [cursor=pointer]
+      - generic [ref=f4e853]:
+        - generic [ref=f4e854]:
+          - link "Araa Soft Logo Araa Soft Engineering & Growth" [ref=f4e855] [cursor=pointer]:
+            - /url: /
+            - img "Araa Soft Logo" [ref=f4e856]
+            - generic [ref=f4e857]:
+              - generic [ref=f4e858]: Araa Soft
+              - generic [ref=f4e859]: Engineering & Growth
+          - generic [ref=f4e860]:
+            - link "WhatsApp" [ref=f4e861] [cursor=pointer]:
+              - /url: https://wa.me/xxxxx
+            - link "Gmail" [ref=f4e864] [cursor=pointer]:
+              - /url: https://mail.google.com/mail/?view=cm&fs=1&to=araasoft1%40gmail.com
+            - link "Instagram" [ref=f4e867] [cursor=pointer]:
+              - /url: https://instagram.com/araasoft_tech
+            - link "Website" [ref=f4e870] [cursor=pointer]:
+              - /url: https://araasoft.com
+        - navigation "Footer navigation" [ref=f4e873]:
+          - generic [ref=f4e874]:
+            - link "Home" [ref=f4e875] [cursor=pointer]:
+              - /url: /
+            - link "Services" [ref=f4e876] [cursor=pointer]:
+              - /url: /services
+            - link "Who We Help" [ref=f4e877] [cursor=pointer]:
+              - /url: /#niches
+            - link "How It Works" [ref=f4e878] [cursor=pointer]:
+              - /url: /#process
+            - link "About Studio" [ref=f4e879] [cursor=pointer]:
+              - /url: /about
+            - link "Contact Us" [ref=f4e880] [cursor=pointer]:
+              - /url: /contact-us
+            - link "Terms of Service" [ref=f4e881] [cursor=pointer]:
+              - /url: /about#terms
+            - link "Privacy Policy" [ref=f4e882] [cursor=pointer]:
+              - /url: /about#privacy
+            - link "Newsletter" [ref=f4e883] [cursor=pointer]:
+              - /url: "#newsletter"
+            - link "FAQ" [ref=f4e884] [cursor=pointer]:
+              - /url: /#faq
+        - button "Back to top" [ref=f4e886] [cursor=pointer]
+      - generic [ref=f4e890]:
+        - paragraph [ref=f4e891]: 2026 AraaSoft. All rights reserved.
+        - generic [ref=f4e894]:
+          - link "Privacy Policy" [ref=f4e895] [cursor=pointer]:
+            - /url: /about#privacy
+          - generic [ref=f4e896]: •
+          - link "Terms of Service" [ref=f4e897] [cursor=pointer]:
+            - /url: /about#terms
+          - generic [ref=f4e898]: •
+          - link "Contact" [ref=f4e899] [cursor=pointer]:
+            - /url: /contact-us
+  - button "Open Next.js Dev Tools" [ref=f4e905] [cursor=pointer]
