@@ -128,7 +128,7 @@ export const TweetHeader = ({ tweet, logo = "twitter" }) => {
               rel="noreferrer"
               className="text-muted-foreground hover:text-foreground text-sm transition-colors"
             >
-              @{truncate(tweet.user.screen_name, 16)}
+              {truncate(tweet.user.screen_name, 16)}
             </a>
           </div>
         </div>
@@ -199,8 +199,8 @@ export const TweetMedia = ({ tweet }) => {
             <img
               key={photo.url}
               src={photo.url}
-              width={photo.width}
-              height={photo.height}
+              width={48}
+              height={48}
               title={"Photo by " + tweet.user.name}
               alt={tweet.text}
               className="h-64 w-5/6 shrink-0 snap-center snap-always rounded-xl border object-cover shadow-sm"

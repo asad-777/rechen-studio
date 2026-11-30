@@ -27,7 +27,7 @@ export default function Consultation() {
         'Headless CMS integrations (Sanity/Strapi) or Supabase realtime DB',
         'SOC-2 / HIPAA grade role-based authentication and security'
       ],
-      link: '/services/websites-and-web-apps'
+      link: '/services'
     },
     {
       id: 'seo',
@@ -41,7 +41,7 @@ export default function Consultation() {
         'Core Web Vitals crawl bottleneck remediation',
         'High-authority architectural link sculpting'
       ],
-      link: '/services/seo'
+      link: '/services'
     },
     {
       id: 'social',
@@ -55,7 +55,7 @@ export default function Consultation() {
         'Developer relations (DevRel) & open-source alignments',
         'Omnichannel viral conversion funnel engineering'
       ],
-      link: '/services/social-media'
+      link: '/services'
     },
   ];
 
@@ -63,7 +63,7 @@ export default function Consultation() {
   const Icon = currentService.icon;
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto transition-colors duration-300">
+    <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto border-t border-base-c transition-colors duration-300">
       
       <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
         <h2 className="font-heading text-3xl sm:text-5xl font-bold text-text-black tracking-tight">

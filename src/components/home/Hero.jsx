@@ -143,7 +143,7 @@ export default function Hero() {
                   ))}
                 </div>
                 <span className="ml-3 font-mono text-sm font-semibold text-text-content/70">
-                  +36
+                  +30
                 </span>
               </div>
 
@@ -154,7 +154,7 @@ export default function Hero() {
               </div>
 
               <p className="mt-2 font-mono text-sm leading-tight text-text-content/70">
-                <span className="font-bold text-text-content">4.8</span> from 40+
+                <span className="font-bold text-text-content">4.8</span> from 37+
                 satisfied customers
               </p>
             </div>

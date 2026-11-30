@@ -186,3 +186,50 @@ body, div, p{
   scrollbar-width: thin;
   scrollbar-color: var(--primary-color) var(--base-a);
 }
+
+/* Footer wordmark — solid type with a snappy letter hop */
+.footer-wordmark-letter {
+  display: inline-block;
+  margin-right: -0.06em;
+  transform-origin: 50% 100%;
+  color: var(--text-content);
+  will-change: transform;
+}
+
+.footer-wordmark.is-live .footer-wordmark-letter {
+  animation: footer-letter-hop 260ms cubic-bezier(0.2, 1.7, 0.4, 1) both;
+  animation-delay: calc(var(--i) * 16ms);
+}
+
+.footer-wordmark:hover .footer-wordmark-letter,
+.footer-wordmark:active .footer-wordmark-letter {
+  animation: footer-letter-hop 280ms cubic-bezier(0.2, 1.7, 0.4, 1) both;
+  animation-delay: calc(var(--i) * 18ms);
+}
+
+@keyframes footer-letter-hop {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    color: var(--text-content);
+  }
+  35% {
+    transform: translateY(-0.09em) rotate(-4deg);
+    color: var(--primary-color);
+  }
+  68% {
+    transform: translateY(0.01em) rotate(2deg);
+    color: var(--primary-color);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+    color: var(--text-content);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-wordmark.is-live .footer-wordmark-letter,
+  .footer-wordmark:hover .footer-wordmark-letter,
+  .footer-wordmark:active .footer-wordmark-letter {
+    animation: none;
+  }
+}

@@ -5,146 +5,222 @@ import Link from 'next/link';
 import Image from 'next/image';
 import Newsletter from '../common/Newsletter';
 import { useSmoothHashScroll } from '../../lib/useSmoothHashScroll';
-import { 
-  ArrowUp, 
-  WhatsappLogo,
-  EnvelopeSimple,
-  InstagramLogo,
-  Globe,
-  Copyright
-} from '@phosphor-icons/react';
+
+const navLinks = [
+  { name: 'What we do', href: '/services' },
+  { name: 'How it works', href: '/#process' },
+  { name: 'About Us', href: '/about' },
+  { name: 'Ai360', href: '/ai360' },
+  { name: 'Contact Us', href: '/contact-us' },
+];
+
+const offices = [
+  {
+    country: 'United States',
+    flag: '/flags/us.svg',
+    city: 'Greenwich',
+    region: 'Connecticut',
+    lines: ['', 'Greenwich, CT 06830'],
+    hq: true,
+  },
+  {
+    country: 'United States',
+    flag: '/flags/us.svg',
+    city: 'Reston',
+    region: 'Virginia',
+    lines: ['', 'Reston, VA 20190'],
+  },
+  {
+    country: 'Türkiye',
+    flag: '/flags/tr.svg',
+    city: 'Istanbul',
+    lines: ['Büyükdere Caddesi 185', 'Levent, 34394 İstanbul'],
+  },
+];
 
 export default function Footer() {
   const { handleHashClick, scrollToTop } = useSmoothHashScroll();
+  const wordmarkRef = React.useRef(null);
 
-  const sitemapLinks = [
-    { name: 'Home', href: '/' },
-    { name: 'Services', href: '/services' },
-    { name: 'Who We Help', href: '/#niches' },
-    { name: 'How It Works', href: '/#process' },
-    { name: 'About Studio', href: '/about' },
-    { name: 'Contact Us', href: '/contact-us' },
-  ];
+  React.useEffect(() => {
+    const node = wordmarkRef.current;
+    if (!node) return undefined;
 
-  const otherLinks = [
-    { name: 'Terms of Service', href: '/about#terms' },
-    { name: 'Privacy Policy', href: '/about#privacy' },
-    { name: 'Newsletter', href: '#newsletter' },
-    { name: 'FAQ', href: '/#faq' },
-  ];
+    let done = false;
+    let timer;
+    let interval;
+    let ticks = 0;
+    const check = () => {
+      if (done) return;
+      const rect = node.getBoundingClientRect();
+      if (rect.top >= window.innerHeight) return;
+      done = true;
+      node.classList.add('is-live');
+      timer = window.setTimeout(() => node.classList.remove('is-live'), 1200);
+      window.clearInterval(interval);
+      window.removeEventListener('scroll', check);
+      window.removeEventListener('resize', check);
+    };
 
-  const footerLinks = [...sitemapLinks, ...otherLinks];
-
-  const socials = [
-    { icon: WhatsappLogo, label: 'WhatsApp', href: 'https://wa.me/xxxxx', color: '#25D366' },
-    { icon: EnvelopeSimple, label: 'Gmail', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=araasoft1%40gmail.com', color: '#EA4335' },
-    { icon: InstagramLogo, label: 'Instagram', href: 'https://instagram.com/araasoft_tech', color: '#E4405F' },
-    { icon: Globe, label: 'Website', href: 'https://araasoft.com', color: 'var(--primary-color)' },
-  ];
+    interval = window.setInterval(() => {
+      check();
+      if (++ticks > 120) window.clearInterval(interval);
+    }, 250);
+    check();
+    window.addEventListener('scroll', check, { passive: true });
+    window.addEventListener('resize', check);
+    return () => {
+      window.clearInterval(interval);
+      window.removeEventListener('scroll', check);
+      window.removeEventListener('resize', check);
+      if (timer) window.clearTimeout(timer);
+    };
+  }, []);
 
   return (
-    <footer id="footer" className="relative min-h-screen w-full bg-base-a text-text-content border-t border-base-c flex flex-col justify-between pt-28 sm:pt-36 md:pt-40 pb-8 sm:pb-12 overflow-hidden">
-      
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-primary-color/5 rounded-full blur-[140px] pointer-events-none" />
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex-1 flex flex-col justify-between space-y-12 sm:space-y-16 relative z-10">
-        
-        {/* Top: Newsletter Subscription Bar */}
-        <section id="newsletter" aria-label="Studio Newsletter" className="w-full">
-          <Newsletter />
-        </section>
-
-        {/* Middle: Clean Brand & Links Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pt-4 pb-12 border-b border-base-c/60 flex-1 items-start text-center lg:text-left">
-          
-          {/* Col 1: Logo, Tagline & Socials */}
-          <div className="lg:col-span-4 space-y-5 flex flex-col items-center lg:items-start">
-            <Link href="/" className="cursor-target flex items-center gap-3.5 group w-fit">
+    <footer
+      id="footer"
+      className="relative flex h-svh max-h-svh w-full flex-col border-t border-base-c bg-black text-text-content"
+    >
+      <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between px-4  pt-[clamp(3.75rem,8vh,8rem)] sm:px-6  lg:px-8">
+        <div className="grid gap-4 sm:gap-[clamp(1.25rem,2vh,2.5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-start lg:gap-[clamp(2rem,5vh,5rem)]">
+          <div>
+            <Link
+              href="/"
+              className="group inline-flex items-center gap-3"
+              aria-label="Araa Soft home"
+            >
               <Image
                 src="/image.png"
-                alt="Araa Soft Logo"
-                width={48}
-                height={48}
-                className="w-11 h-11 object-contain group-hover:scale-105 transition-transform"
+                alt=""
+                width={40}
+                height={40}
+                className="h-9 w-auto object-contain transition-opacity group-hover:opacity-80"
               />
-              <div className="flex flex-col">
-                <span className="font-heading text-2xl font-bold tracking-tight text-text-content">
-                  Araa Soft
-                </span>
-                <span className="font-mono text-xs tracking-widest uppercase text-primary-color font-semibold">
-                  Engineering & Growth
-                </span>
-              </div>
+              <span className="font-heading text-2xl font-bold tracking-tight text-text-content">
+                Araa Soft
+              </span>
             </Link>
 
-            {/* Social Icons */}
-            <div className="flex items-center gap-3 pt-2 justify-center lg:justify-start">
-              {socials.map((social) => {
-                const Icon = social.icon;
-                return (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={social.label}
-                    className="cursor-target p-3 rounded-2xl bg-base-b border border-base-c text-text-content/70 hover:text-primary-color hover:border-primary-color/60 hover:scale-110 transition-all shadow-sm"
-                  >
-                    <Icon weight="fill" className="w-6 h-6" style={{ color: social.color }} />
-                  </a>
-                );
-              })}
-            </div>
-          </div>
+            <p className="mt-3 max-w-sm font-sans text-[15px] leading-relaxed text-text-content/70">
+              Websites, Google listings and AI chat for people who work with
+              their hands.
+            </p>
 
-          <nav aria-label="Footer navigation" className="md:col-span-2 lg:col-span-6">
-            <div className="grid grid-cols-2 gap-x-6 gap-y-5 text-center text-base sm:grid-cols-3 sm:text-left lg:text-lg">
-              {footerLinks.map((link) => (
+            <nav
+              aria-label="Footer"
+              className="mt-5 hidden flex-wrap gap-x-8 gap-y-3 sm:flex"
+            >
+              {navLinks.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
                   onClick={(e) => handleHashClick(e, link.href)}
-                  className="cursor-target w-fit justify-self-center text-text-content/70 transition-all hover:translate-x-1 hover:text-primary-color sm:justify-self-start"
+                  className="font-sans text-2xl text-text-content/80 transition-colors hover:text-primary-color"
                 >
-                  {link.name}
+                  {link.name} <span className="text-primary-color">●</span>
                 </Link>
               ))}
+            </nav>
+          </div>
+
+          <section
+            id="newsletter"
+            aria-label="Studio newsletter"
+            className="w-full lg:justify-self-end"
+          >
+            <Newsletter />
+          </section>
+        </div>
+
+        <div className="mt-4 grid gap-3 sm:mt-[clamp(1.25rem,2.5vh,3rem)] sm:grid-cols-3 sm:gap-6">
+          {offices.map((office) => (
+            <article key={office.city} className="min-w-0">
+              <div className="flex items-center gap-2">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={office.flag}
+                  alt=""
+                  width={24}
+                  height={16}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-4 w-6 shrink-0 rounded-[2px] object-cover ring-1 ring-white/10"
+                />
+                <h3 className="font-heading text-lg font-semibold leading-none tracking-tight text-text-content sm:text-2xl">
+                  {office.country}
+                </h3>
+              </div>
+
+              <p className="mt-1.5 font-sans text-[15px] leading-6 text-text-content/70">
+                <span className="font-semibold text-text-content">
+                  {office.city}
+                </span>
+                {office.region && <span>, {office.region}</span>}
+                {office.hq && (
+                  <span className="ml-2 font-semibold uppercase tracking-wider text-primary-color">
+                    HQ
+                  </span>
+                )}
+              </p>
+
+              <address className="mt-1 not-italic font-sans text-xl leading-5 text-text-content/60 sm:leading-6">
+                {office.lines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </address>
+            </article>
+          ))}
+        </div>
+
+        <div className="pt-[clamp(0.5rem,1vh,2rem)]">
+          <div className="flex flex-col gap-1.5 border-t border-white/[0.08] pt-3 sm:flex-row sm:items-center sm:justify-between sm:gap-2 sm:pt-4">
+            <p className="font-sans text-xl flex gap-2 text-text-content/50">
+              <span className="text-4xl">©</span> {new Date().getFullYear()} Araa Soft. All rights reserved.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-1 font-sans text-3xl text-text-content/60">
+              <Link
+                href="/about#privacy"
+                className="transition-colors hover:text-primary-color"
+              >
+                Privacy
+              </Link>
+              <Link
+                href="/about#terms"
+                className="transition-colors hover:text-primary-color"
+              >
+                Terms
+              </Link>
+              <button
+                type="button"
+                onClick={scrollToTop}
+                className="text-primary ml-4 transition-colors hover:text-primary-color"
+              >
+                Back to top
+              </button>
             </div>
-          </nav>
-
-          {/* Col 4: Back to Top */}
-          <div className="lg:col-span-2 flex lg:justify-end">
-            <button
-              onClick={scrollToTop}
-              type="button"
-              className="cursor-target py-3 px-5 rounded-2xl bg-base-b border border-base-c hover:border-primary-color text-text-content/80 hover:text-text-content font-mono text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2.5 transition-all shadow-sm cursor-pointer hover:-translate-y-0.5 w-full lg:w-auto"
-            >
-              <span>Back to top</span>
-              <ArrowUp weight="bold" className="w-4 h-4 text-primary-color" />
-            </button>
           </div>
 
+          <p
+            ref={wordmarkRef}
+            aria-hidden="true"
+            className="footer-wordmark  select-none overflow-hidden whitespace-nowrap font-heading font-bold leading-[1.48] sm:mt-[clamp(0.75rem,2vh,1.5rem)]"
+            style={{ fontSize: 'min(18vw, 19vh, 15rem)' }}
+          >
+            {'Araa Soft'.split('').map((letter, index) => (
+              <span
+                key={`${letter}-${index}`}
+                className="footer-wordmark-letter"
+                style={{ '--i': index }}
+              >
+                {letter === ' ' ? '\u00A0' : letter}
+              </span>
+            ))}
+          </p>
         </div>
-
-        {/* Bottom: Copyrights & Legal Links */}
-        <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-text-content/60 text-center">
-          <p className='flex text-base'><Copyright className=" h-6 w-6 pr-2"></Copyright> {new Date().getFullYear()} AraaSoft. All rights reserved.</p>
-          <div className="flex items-center gap-6 text-xl">
-            <Link href="/about#privacy" className="hover:text-primary-color transition-colors">
-              Privacy Policy
-            </Link>
-            <span className="text-base-c">•</span>
-            <Link href="/about#terms" className="hover:text-primary-color transition-colors">
-              Terms of Service
-            </Link>
-            <span className="text-base-c">•</span>
-            <Link href="/contact-us" className="hover:text-primary-color transition-colors">
-              Contact
-            </Link>
-          </div>
-        </div>
-
       </div>
     </footer>
   );

@@ -61,7 +61,8 @@ export default function AboutPolicies() {
         return (
           <div
             key={item.id}
-            className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
+            id={item.id}
+            className={`scroll-mt-24 rounded-2xl border transition-all duration-300 overflow-hidden ${
               isOpen
                 ? 'bg-base-b border-primary-color shadow-xl'
                 : 'bg-base-b/60 border-base-c hover:border-text-content/40'

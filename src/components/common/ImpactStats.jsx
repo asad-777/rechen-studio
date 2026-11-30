@@ -1,153 +1,123 @@
-import React from 'react';
-import MagicBento from '../ui/MagicBento';
+"use client";
 
-const impactTiles = [
-  {
-    id: 'direct-response',
-    label: 'Direct response',
-    figure: '1 tap',
-    title: 'From Maps to a call',
-    text: 'Photos, hours and reviews beside a direct way to reach you.',
-    colSpan: 2,
-  },
-  {
-    id: 'mobile',
-    label: 'Your work, up front',
-    figure: 'On their screen',
-    title: 'Made for mobile',
-    text: 'Fast pages put your projects in front of customers wherever they are.',
-    image: '/home-cto/pic3.jpg',
-    colSpan: 2,
-    rowSpan: 2,
-  },
-  {
-    id: 'local',
-    label: 'Local discovery',
-    figure: 'Maps',
-    title: 'Be found nearby',
-    text: 'Show up when nearby customers search for your services.',
-    colSpan: 2,
-  },
-  {
-    id: 'chatbot',
-    label: 'Always useful',
-    figure: 'Answers',
-    title: 'While you work',
-    text: 'The chatbot handles service area, pricing and availability.',
-    colSpan: 2,
-  },
-  {
-    id: 'lead',
-    label: 'Lead delivery',
-    figure: 'Quote',
-    title: 'Requests to your phone',
-    text: 'Name, number and what they need, without stopping the job.',
-    colSpan: 1,
-  },
-  {
-    id: 'ownership',
-    label: 'Your business. Your assets.',
-    figure: 'All yours',
-    title: 'No lock-in',
-    text: 'Your website, listing and content stay yours.',
-    colSpan: 1,
-  },
+import React, { useEffect, useRef, useState } from "react";
+
+const stats = [
+  { id: "businesses", value: 37, label: "Businesses helped" },
+  { id: "ai", value: 17, label: "AI360 transformations" },
+  { id: "websites", value: 14, label: "Custom websites built" },
 ];
 
-const renderTile = (tile) => {
-  const compact = tile.colSpan === 1;
+function CountUp({ value }) {
+  const ref = useRef(null);
+  const [display, setDisplay] = useState(value);
+
+  useEffect(() => {
+    const node = ref.current;
+    if (!node) return;
+
+    let frame = 0;
+    let started = false;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting) || started) return;
+
+        started = true;
+        observer.disconnect();
+
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const duration = 1400;
+        const start = performance.now();
+
+        const tick = (now) => {
+          const progress = Math.min(1, Math.max(0, (now - start) / duration));
+          const eased = 1 - Math.pow(1 - progress, 3);
+          setDisplay(Math.round(value * eased));
+          if (progress < 1) frame = requestAnimationFrame(tick);
+        };
+
+        setDisplay(0);
+        frame = requestAnimationFrame(tick);
+      },
+      { threshold: 0.35 }
+    );
+
+    observer.observe(node);
+
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    };
+  }, [value]);
 
   return (
-    <div className="relative flex h-full w-full flex-col justify-between text-left">
-      {tile.image && (
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -inset-5 -z-10 bg-[linear-gradient(180deg,rgba(0,0,0,0.72)_0%,rgba(0,0,0,0.25)_35%,rgba(0,0,0,0.85)_100%)]"
-        />
-      )}
-
-      <div className="relative">
-        <p
-          className={`font-mono text-[10px] font-semibold uppercase tracking-[0.18em] sm:text-[11px] ${
-            tile.image ? 'text-white/85' : 'text-primary-color/85'
-          }`}
-        >
-          {tile.label}
-        </p>
-        <h3 className="mt-1.5 font-heading text-base font-semibold leading-tight text-text-content sm:text-lg">
-          {tile.title}
-        </h3>
-      </div>
-
-      <div className="relative mt-3">
-        <span
-          className={`block font-heading font-medium leading-none text-text-content ${
-            compact ? 'text-2xl' : 'text-3xl sm:text-4xl'
-          }`}
-        >
-          {tile.figure}
-        </span>
-        <p className="mt-1.5 font-sans text-[11px] leading-relaxed text-text-content/65 sm:text-xs">
-          {tile.text}
-        </p>
-      </div>
-    </div>
+    <span ref={ref}>
+      <span className="sr-only">{value}</span>
+      <span aria-hidden="true">{display}</span>
+    </span>
   );
-};
+}
 
-const items = impactTiles.map((tile) => ({
-  ...tile,
-  content: renderTile(tile),
-}));
+const Photo = ({ className = "" }) => (
+  <div className={`overflow-hidden bg-base-b ${className}`}>
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img
+      src="/trades/plumbing.webp"
+      alt=""
+      loading="lazy"
+      decoding="async"
+      className="h-full w-full object-cover object-center grayscale"
+    />
+    <span className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black via-black/40 to-black/5" />
+    <span className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/90 via-black/25 to-transparent" />
+    <div className="absolute bottom-6 left-5 sm:bottom-8 sm:left-7 xl:bottom-10 xl:left-10">
+      <p className="font-heading text-5xl font-bold leading-none tracking-tight text-text-content sm:text-6xl">
+        Your Unfair Advantage
+      </p>
+      <p className="mt-2 font-sans text-xs text-text-content/70 sm:text-sm">
+        See results in days not months!
+      </p>
+    </div>
+  </div>
+);
 
 export default function ImpactStats() {
   return (
-    <section className="relative w-full overflow-hidden border-b border-base-c bg-black py-14 sm:py-16">
-      <div className="mx-auto flex max-w-7xl flex-col px-4 sm:px-6 lg:px-8">
-        <div className="mb-6 flex flex-col justify-between gap-3 sm:mb-8 sm:flex-row sm:items-end">
-          <div>
-            <p className="mb-2 font-mono text-xs uppercase tracking-widest text-primary-color sm:text-sm">
-              Built to bring in work
-            </p>
-            <h2 className="max-w-2xl font-heading text-3xl font-bold leading-tight tracking-tight text-text-content sm:text-4xl">
-              Every part works harder.
+    <section className="relative isolate max-h-screen overflow-hidden border-b border-base-c bg-black py-20 sm:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-center lg:gap-16">
+          <div className="max-w-xl">
+            
+            <h2 className="mt-4 font-heading text-4xl font-bold leading-[0.95] tracking-tight text-text-content sm:text-5xl xl:text-6xl">
+              The work shows up
+              <br />
+              <span className="text-primary-color">in the numbers.</span>
             </h2>
+            <p className="mt-5 max-w-md font-sans text-base leading-relaxed text-text-content/70">
+              Still got questions? Book a free consultation and we’ll show you how we can help your business grow.
+            </p>
           </div>
-          <p className="max-w-md font-sans text-sm leading-relaxed text-text-content/70">
-            A connected online presence that helps nearby customers find you, trust your work and get in touch.
-          </p>
+
+          <Photo className="relative aspect-[16/10] w-full lg:aspect-[4/3]" />
         </div>
 
-        <MagicBento
-          items={items}
-          columns={6}
-          rowHeight={220}
-          gap={16}
-          radius={16}
-          theme="dark"
-          glowColor="#ABF993"
-          disableAnimations
-          enableBorderGlow={false}
-          enableSpotlight={false}
-          enableStars={false}
-          enableTilt={false}
-          enableMagnetism={false}
-          clickEffect={false}
-          intro={false}
-          textAutoHide={false}
-          style={{
-            '--mb-surface': 'linear-gradient(180deg, rgba(26, 26, 26, 0.92) 0%, rgba(8, 8, 8, 0.96) 100%)',
-            '--mb-edge': 'rgba(255, 255, 255, 0.07)',
-            '--mb-highlight': 'rgba(255, 255, 255, 0.05)',
-            '--mb-shadow': '0 24px 48px -32px rgba(0, 0, 0, 0.9)',
-            '--mb-ink': '#eeeeee',
-            '--mb-muted': 'rgba(238, 238, 238, 0.65)',
-            '--mb-faint': 'rgba(238, 238, 238, 0.3)',
-            '--mb-line': 'rgba(238, 238, 238, 0.1)',
-            '--mb-spot-alpha': 0.06,
-            '--mb-glow-alpha': 0.7,
-          }}
-        />
+        <dl
+          aria-label="Impact by the numbers"
+          className="mt-14 grid grid-cols-3 gap-4 sm:mt-16 sm:gap-8"
+        >
+          {stats.map((stat) => (
+            <div key={stat.id} className="flex flex-col-reverse">
+              <dt className="mt-3 font-sans text-lg leading-snug text-text-content/60">
+                {stat.label}
+              </dt>
+              <dd className="m-0 font-heading text-6xl font-bold leading-[0.85] tracking-tight tabular-nums text-primary-color sm:text-8xl xl:text-9xl">
+                <CountUp key={stat.value} value={stat.value} />
+              </dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );
