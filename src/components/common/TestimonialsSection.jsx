@@ -12,7 +12,7 @@ const testimonials = [
     company: "Whitcombe Plumbing",
     avatar: "https://randomuser.me/api/portraits/men/32.jpg",
     quote:
-      "Ai360 is great, now i am on chatgpt and google, top of the search in my town. Thanks to Mathew and Araasoft.",
+      "Ai360 is great, now i am on chatgpt and google, top of the search in my town. Thanks to David and Araasoft.",
   },
   {
     name: "Marcus Bell",
