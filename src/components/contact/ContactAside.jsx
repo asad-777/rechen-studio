@@ -1,33 +1,36 @@
 import React from 'react';
-import { Buildings, Clock, MapPin } from '@phosphor-icons/react/dist/ssr';
+import Link from 'next/link';
+import Image from 'next/image';
+import { Buildings } from '@phosphor-icons/react/dist/ssr';
 
-const offices = [
-  {
-    country: 'United States',
-    flag: '/flags/us.svg',
-    city: 'Greenwich',
-    region: 'Connecticut',
-    address: 'Greenwich, CT 06830',
-    hours: 'Mon–Fri · 9am–6pm ET',
-    hq: true,
-  },
-  {
-    country: 'United States',
-    flag: '/flags/us.svg',
-    city: 'Reston',
-    region: 'Virginia',
-    address: 'Reston, VA 20190',
-    hours: 'Mon–Fri · 9am–6pm ET',
-  },
-  {
-    country: 'Türkiye',
-    flag: '/flags/tr.svg',
-    city: 'Istanbul',
-    region: 'Levent',
-    address: 'Büyükdere Caddesi 185, Levent, 34394 İstanbul',
-    hours: 'Mon–Fri · 9am–6pm TRT',
-  },
-];
+// Addresses hidden per request — replaced with email + CTA below.
+// const offices = [
+//   {
+//     country: 'United States',
+//     flag: '/flags/us.svg',
+//     city: 'Greenwich',
+//     region: 'Connecticut',
+//     address: 'Greenwich, CT 06830',
+//     hours: 'Mon–Fri · 9am–6pm ET',
+//     hq: true,
+//   },
+//   {
+//     country: 'United States',
+//     flag: '/flags/us.svg',
+//     city: 'Reston',
+//     region: 'Virginia',
+//     address: 'Reston, VA 20190',
+//     hours: 'Mon–Fri · 9am–6pm ET',
+//   },
+//   {
+//     country: 'Türkiye',
+//     flag: '/flags/tr.svg',
+//     city: 'Istanbul',
+//     region: 'Levent',
+//     address: 'Büyükdere Caddesi 185, Levent, 34394 İstanbul',
+//     hours: 'Mon–Fri · 9am–6pm TRT',
+//   },
+// ];
 
 export default function ContactAside() {
   return (
@@ -40,55 +43,31 @@ export default function ContactAside() {
           Three studios. One team.
         </h2>
         <p className="font-sans text-sm leading-relaxed text-text-content/70">
-          Drop by the HQ or send a note through the form. We work across US time
-          zones and Istanbul, and reply within one business day.
+          Send a note through the form or email us directly. We work across US
+          time zones and Istanbul, and reply within one business day.
         </p>
       </div>
 
-      <div className="space-y-3">
-        {offices.map((office) => (
-          <article
-            key={office.city}
-            className="rounded-2xl border border-base-c bg-base-b p-5 transition-colors duration-300 hover:border-primary-color/50"
-          >
-            <div className="flex items-center gap-3">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={office.flag}
-                alt=""
-                width={24}
-                height={16}
-                loading="lazy"
-                decoding="async"
-                className="h-4 w-6 shrink-0 rounded-[2px] object-cover ring-1 ring-white/10"
-              />
-              <div className="min-w-0">
-                <h3 className="flex items-center gap-2 font-heading text-lg font-bold leading-none tracking-tight text-text-content">
-                  {office.city}
-                  {office.hq && (
-                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-primary-color">
-                      HQ
-                    </span>
-                  )}
-                </h3>
-                <p className="mt-1 font-sans text-xs text-text-content/60">
-                  {office.region}, {office.country}
-                </p>
-              </div>
-            </div>
-
-            <div className="mt-4 space-y-2 border-t border-base-c/70 pt-4">
-              <p className="flex items-start gap-2 font-sans text-sm leading-snug text-text-content/70">
-                <MapPin weight="duotone" className="mt-0.5 h-4 w-4 shrink-0 text-primary-color" />
-                <span>{office.address}</span>
-              </p>
-              <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-text-content/55">
-                <Clock weight="duotone" className="h-4 w-4 shrink-0 text-primary-color" />
-                <span>{office.hours}</span>
-              </p>
-            </div>
-          </article>
-        ))}
+      <div className="rounded-2xl border border-base-c bg-base-b p-5 transition-colors duration-300 hover:border-primary-color/50">
+        <Image
+          src="/image.png"
+          alt="Araa Soft"
+          width={48}
+          height={48}
+          className="h-12 w-auto object-contain"
+        />
+        <a
+          href="mailto:info@araasoft.com"
+          className="mt-4 block font-heading text-xl font-bold tracking-tight text-text-content transition-colors hover:text-primary-color sm:text-2xl"
+        >
+          info@araasoft.com
+        </a>
+        <Link
+          href="#book-scoping-form"
+          className="mt-5 inline-flex items-center justify-center rounded-full bg-primary-color px-6 py-3 font-mono text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-primary-color/90"
+        >
+          Book a discovery call
+        </Link>
       </div>
 
       <div className="flex items-start gap-3 rounded-2xl border border-base-c bg-base-b/60 p-5">

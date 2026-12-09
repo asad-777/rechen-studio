@@ -14,29 +14,30 @@ const navLinks = [
   { name: 'Contact Us', href: '/contact-us' },
 ];
 
-const offices = [
-  {
-    country: 'United States',
-    flag: '/flags/us.svg',
-    city: 'Greenwich',
-    region: 'Connecticut',
-    lines: ['', 'Greenwich, CT 06830'],
-    hq: true,
-  },
-  {
-    country: 'United States',
-    flag: '/flags/us.svg',
-    city: 'Reston',
-    region: 'Virginia',
-    lines: ['', 'Reston, VA 20190'],
-  },
-  {
-    country: 'Türkiye',
-    flag: '/flags/tr.svg',
-    city: 'Istanbul',
-    lines: ['Büyükdere Caddesi 185', 'Levent, 34394 İstanbul'],
-  },
-];
+// Addresses hidden per request — replaced with email + CTA below.
+// const offices = [
+//   {
+//     country: 'United States',
+//     flag: '/flags/us.svg',
+//     city: 'Greenwich',
+//     region: 'Connecticut',
+//     lines: ['', 'Greenwich, CT 06830'],
+//     hq: true,
+//   },
+//   {
+//     country: 'United States',
+//     flag: '/flags/us.svg',
+//     city: 'Reston',
+//     region: 'Virginia',
+//     lines: ['', 'Reston, VA 20190'],
+//   },
+//   {
+//     country: 'Türkiye',
+//     flag: '/flags/tr.svg',
+//     city: 'Istanbul',
+//     lines: ['Büyükdere Caddesi 185', 'Levent, 34394 İstanbul'],
+//   },
+// ];
 
 export default function Footer() {
   const { handleHashClick, scrollToTop } = useSmoothHashScroll();
@@ -133,46 +134,19 @@ export default function Footer() {
           </section>
         </div>
 
-        <div className="mt-4 grid gap-3 sm:mt-[clamp(1.25rem,2.5vh,3rem)] sm:grid-cols-3 sm:gap-6">
-          {offices.map((office) => (
-            <article key={office.city} className="min-w-0">
-              <div className="flex items-center gap-2">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={office.flag}
-                  alt=""
-                  width={24}
-                  height={16}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-4 w-6 shrink-0 rounded-[2px] object-cover ring-1 ring-white/10"
-                />
-                <h3 className="font-heading text-lg font-semibold leading-none tracking-tight text-text-content sm:text-2xl">
-                  {office.country}
-                </h3>
-              </div>
-
-              <p className="mt-1.5 font-sans text-[15px] leading-6 text-text-content/70">
-                <span className="font-semibold text-text-content">
-                  {office.city}
-                </span>
-                {office.region && <span>, {office.region}</span>}
-                {office.hq && (
-                  <span className="ml-2 font-semibold uppercase tracking-wider text-primary-color">
-                    HQ
-                  </span>
-                )}
-              </p>
-
-              <address className="mt-1 not-italic font-sans text-xl leading-5 text-text-content/60 sm:leading-6">
-                {office.lines.map((line) => (
-                  <span key={line} className="block">
-                    {line}
-                  </span>
-                ))}
-              </address>
-            </article>
-          ))}
+        <div className="mt-4 flex flex-col gap-4 sm:mt-[clamp(1.25rem,2.5vh,3rem)] sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+          <a
+            href="mailto:info@araasoft.com"
+            className="font-heading text-xl font-semibold tracking-tight text-text-content transition-colors hover:text-primary-color sm:text-2xl"
+          >
+            info@araasoft.com
+          </a>
+          <Link
+            href="/contact-us"
+            className="inline-flex w-fit items-center justify-center rounded-full bg-primary-color px-6 py-3 font-mono text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-primary-color/90 sm:text-sm"
+          >
+            Book a discovery call
+          </Link>
         </div>
 
         <div className="pt-[clamp(0.5rem,1vh,2rem)]">
