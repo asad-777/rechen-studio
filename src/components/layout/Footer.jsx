@@ -134,13 +134,38 @@ export default function Footer() {
           </section>
         </div>
 
-        <div className="mt-4 flex flex-col gap-4 sm:mt-[clamp(1.25rem,2.5vh,3rem)] sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-          <a
-            href="mailto:info@araasoft.com"
-            className="font-heading text-xl font-semibold tracking-tight text-text-content transition-colors hover:text-primary-color sm:text-2xl"
-          >
-            info@araasoft.com
-          </a>
+        <div className="mt-4 grid gap-4 sm:mt-[clamp(1.25rem,2.5vh,3rem)] sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:gap-6">
+          <div className="space-y-1.5 font-sans text-[15px] leading-6 text-text-content/70">
+            <p className="flex flex-wrap items-center gap-x-2">
+              <span className="font-semibold text-text-content">Email:</span>
+              <a
+                href="mailto:info@araasoft.com"
+                className="transition-colors hover:text-primary-color"
+              >
+                info@araasoft.com
+              </a>
+              <span className="text-text-content/40">·</span>
+              <a
+                href="mailto:fitammar@icloud.com"
+                className="transition-colors hover:text-primary-color"
+              >
+                fitammar@icloud.com
+              </a>
+            </p>
+            <p>
+              <span className="font-semibold text-text-content">Phone:</span>{' '}
+              <a
+                href="tel:+923134037661"
+                className="transition-colors hover:text-primary-color"
+              >
+                +92 313 4037661
+              </a>
+            </p>
+            <address className="not-italic">
+              <span className="font-semibold text-text-content">Address:</span>{' '}
+              Street number 5, Lahore, 54600, PK
+            </address>
+          </div>
           <Link
             href="/contact-us"
             className="inline-flex w-fit items-center justify-center rounded-full bg-primary-color px-6 py-3 font-mono text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-primary-color/90 sm:text-sm"

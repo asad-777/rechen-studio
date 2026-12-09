@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Buildings } from '@phosphor-icons/react/dist/ssr';
+import { Buildings, EnvelopeSimple, MapPin, Phone } from '@phosphor-icons/react/dist/ssr';
 
 // Addresses hidden per request — replaced with email + CTA below.
 // const offices = [
@@ -58,10 +58,29 @@ export default function ContactAside() {
         />
         <a
           href="mailto:info@araasoft.com"
-          className="mt-4 block font-heading text-xl font-bold tracking-tight text-text-content transition-colors hover:text-primary-color sm:text-2xl"
+          className="mt-4 flex items-center gap-2 font-sans text-base font-semibold tracking-tight text-text-content transition-colors hover:text-primary-color"
         >
+          <EnvelopeSimple weight="duotone" className="h-4 w-4 shrink-0 text-primary-color" />
           info@araasoft.com
         </a>
+        <a
+          href="mailto:fitammar@icloud.com"
+          className="mt-2 flex items-center gap-2 font-sans text-base tracking-tight text-text-content/80 transition-colors hover:text-primary-color"
+        >
+          <EnvelopeSimple weight="duotone" className="h-4 w-4 shrink-0 text-primary-color" />
+          fitammar@icloud.com
+        </a>
+        <a
+          href="tel:+923134037661"
+          className="mt-2 flex items-center gap-2 font-sans text-base tracking-tight text-text-content/80 transition-colors hover:text-primary-color"
+        >
+          <Phone weight="duotone" className="h-4 w-4 shrink-0 text-primary-color" />
+          +92 313 4037661
+        </a>
+        <p className="mt-2 flex items-start gap-2 font-sans text-sm leading-snug text-text-content/70">
+          <MapPin weight="duotone" className="mt-0.5 h-4 w-4 shrink-0 text-primary-color" />
+          <span>Street number 5, Lahore, 54600, PK</span>
+        </p>
         <Link
           href="#book-scoping-form"
           className="mt-5 inline-flex items-center justify-center rounded-full bg-primary-color px-6 py-3 font-mono text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-primary-color/90"
